@@ -2,16 +2,19 @@ Welcome to the Leikr wiki!
 
 Here is a current quick list of api methods to get started.
 
-sprite(int id, float x, float y)
+`sprite(int id, double x, double y)`
 
-square(float x, float y, float width, float height, int color, boolean fill)
+`square(double x, double y, double width, double height, int color, boolean fill)
 
-map(float x, float y)
+`map(double x, double y)`
 
-key(String keyName) examples: `Left, Right, Up, Down, Space, X, Z `
+`key(String keyName) examples: [Left, Right, Up, Down, Space, X, Z]  `
 
-button(int buttonId) this is for single player.
+`button(int buttonId) this is for single player.`
 
-button(int buttonId, int player) 
+`button(int buttonId, int player) `
+
+
+For generating audio sfx I highly recommend PFXR from this link: https://github.com/mgsx-dev/pfxr
 
 
