@@ -14,7 +14,9 @@ Here is a current quick list of api methods to get started.
 
 `button(int buttonId, int player) `
 
-[info] square uses software rendering and extraneous usage may cause lag.
+### [info]
+square uses software rendering and extraneous usage may cause lag.
+
 For generating audio sfx I highly recommend PFXR from this link: https://github.com/mgsx-dev/pfxr
 
 
