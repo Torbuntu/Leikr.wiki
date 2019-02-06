@@ -16,7 +16,10 @@ Here is a current quick list of api methods to get started.
 
 `map(float x, float y)`
 
-`mapCellId(float x, float y)` this returns the ID of a given tile on the map. Very useful for making map collision detection.
+`mapGet(float x, float y)` this returns the ID of a given tile on the map. Very useful for making map collision detection.
+
+`mapSet(float x, float y, int id)` sets a tile at the given x,y with the given tile ID (1 indexed, sprites are 0 indexed)
+
 
 `key(String keyName)` examples: [Left, Right, Up, Down, Space, X, Z] 
 
