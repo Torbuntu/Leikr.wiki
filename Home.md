@@ -28,7 +28,7 @@ Here is a current quick list of api methods to get started.
 `button(int buttonId, int player) `
 
 ### [info]
-rect uses software rendering and extraneous usage may cause lag.
+rect uses software rendering and extraneous usage may cause lag. Especially noticeable on the RPI. Try using a sprite instead.
 
 For generating audio sfx I highly recommend PFXR from this link: https://github.com/mgsx-dev/pfxr
 
