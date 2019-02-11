@@ -105,23 +105,39 @@ sets the color for the shape drawing methods with the given rgb float values.
 
 `void bgColor(int color)`
 
+Sets the background color of the screen given the color ID.
+
 `void bgColor(float r, float gr, float b)`
 
+Sets the background color of the screen given the rgb color values.
+
 `void bgColor(float[] color)`
+
+Sets the background color of the screen given an array of rgb values.
 
 ## text methods
 `void text(String text, float x, float y, int color)`
 
+Draws a string of text at the given x and y coordinates with the given color ID.
+
 `void text(String text, float x, float y, float[] color)`
+
+Draws a string of text to the screen given the x and y coordinates with the given array of rgb values.
 
 `void text(String text, float x, float y, float width, int color)`
 
+Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.
+
 `void text(String text, float x, float y, float width, float[] color)`
+
+Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.
 
 ## sprites
 
 #### the |16|32|64| are optional variations of the same methods. Example: sprite(0,0,0) can also be sprite16(0,0,0)
 `void sprite|16|32|64|(int id, float x, float y)`
+
+Draws a Sprite with the given ID at the given x and y coordinates.
 
 `void sprite|16|32|64|(int id, float x, float y, float degr)`
 
@@ -145,7 +161,10 @@ sets the color for the shape drawing methods with the given rgb float values.
 `void line(float x1, float y1, float x2, float y2)`
 
 ## Audio handling
+#### note: all audio `name` parameters auto-assume a `.wav` ending.
 `void sfx(String name)`
+
+Plays a sound fx with the given name.
 
 `void sfx(String name, float vol, float pit, float pan)`
 
