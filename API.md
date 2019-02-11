@@ -1,48 +1,107 @@
 # Leikr Engine API
 
 ## custom prop functions
-`int getUsedSprites() `
+`int getUsedSprites() ` 
 
+returns the current amount of sprites being drawn to the screen. 
    
 ## Helper methods
 `void FPS()` 
 
+prints the frames per second to the terminal.
 
 ## Image methods
-`void loadImages() `
+
+#### note: the image `name` parameter auto-assumes `.png` ending. 
+`void loadImages()`
+
+loads the images from the selected program's `Art` directory to be used.
 
 `void image(String name, float x, float y)`
 
+draws the image by name at the x and y coordinates.
+
 `void image(String name, float x, float y, float w, float h)`
+
+draws the image by name at the x and y coordinates with the size of the given width and height.
 
 `void image(String name, float x, float y, float w, float h, boolean flipv)`
 
+draws the image by name at the x and y coordinates with the size of the given width and height and if flipv is `true` it will flip the image.
+
+
 
 ## Map methods
+#### note: the `map` parameter auto-assumes a `.tmx` ending.
+
 `void loadMap(String map)`
+
+loads the map with the given name.
 
 `void map()`
 
+draws the loaded map at the default coordinates of x=0,y=0. 
+
 `void map(int x, int y)`
+
+draws the loaded map at the given x and y coordinates (in the top left).
 
 `void map(int x, int y, int layer)`
 
+draws the loaded map's given layer at the given x and y coordinates (in the top left).
+
 `void map(int x, int y, int sx, int sy, int w, int h)`
+
+draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
 
 `void map(int x, int y, int sx, int sy, int w, int h, int layer)`
 
+draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
+
 `int mapGet(float x, float y)`
+
+gets the tile ID at the given x and y coordinates of the map (not the screen!).
 
 `void mapSet(float x, float y, int id)`
 
+sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). 
+
 `int getMapHeight()`
+
+gets the loaded map's height.
 
 `int getMapWidth()`
 
-## start color methods
+gets the loaded map's width.
+
+## color methods
+#### note: There are a number of predefined color's with int ID's. They are subject to change in later versions.
+```
+0 = BLACK
+1 = WHITE
+2 = RED
+3 = GREEN
+4 = BLUE
+5 = YELLOW
+6 = BROWN
+7 = MAGENTA
+8 = CYAN
+9 = TEAL
+10 = TAN
+11 = FOREST
+12 = PINK
+13 = ORANGE
+14 = PURPLE
+15 = CORAL
+16+ = BLACK
+```
 `void drawColor(int color)`
 
+sets the color for the shape drawing methods with the given ID.
+
 `void drawColor(float r, float gr, float b)`
+
+sets the color for the shape drawing methods with the given rgb float values.
 
 `void bgColor(int color)`
 
