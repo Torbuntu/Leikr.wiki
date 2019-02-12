@@ -196,15 +196,26 @@ Stops the file of the given fileName from playing.
 ## input handling
 `boolean button(int button)`
 
+Returns true or false if the given button ID is pressed for a single controller.
+
 `boolean button(int button, int player)`
+
+Returns true or false if the given button ID is pressed for the given player (0 or 1).
 
 `boolean key(String key)`
 
+Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`
+
 `@Override public boolean keyDown(int keyCode)`
 
+Override this method to receive an event if a key is pressed down.
+
 `@Override public boolean keyUp(int keyCode)`
+Override this method to receive an event if a key is released.
 
 `@Override public boolean keyTyped(char character)`
+
+Override this method to receive an event of which character is typed on a keyboard.
 
 `@Override public boolean touchDown(int screenX, int screenY, int pointer, int button)`
 
