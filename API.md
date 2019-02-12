@@ -168,13 +168,29 @@ Plays a sound fx with the given name.
 
 `void sfx(String name, float vol, float pit, float pan)`
 
+Plays a sound fx with the given name, volume, pitch, and pan.
+from the libgdx Sound docs:
+```
+volume - the volume in the range [0,1]
+pitch - the pitch multiplier, 1 == default, >1 == faster, <1 == slower, the value has to be between 0.5 and 2.0
+pan - panning in the range -1 (full left) to 1 (full right). 0 is center position.
+```
+
 `void music(String name)`
+
+Plays a music file with the given name.
 
 `void music(String name, boolean loop)`
 
+Plays a music file with the given name, and boolean for if the music should loop.
+
 `void stopAllMusic()`
 
+Stops all playing audio (like looping music).
+
 `void stopMusic(String fileName)`
+
+Stops the file of the given fileName from playing.
 
 
 ## input handling
