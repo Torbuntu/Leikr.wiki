@@ -134,16 +134,15 @@ Draws a string of text to the screen given the x and y coordinates and with a se
 
 ## sprites
 
-#### the |16|32|64| are optional variations of the same methods. Example: sprite(0,0,0) can also be sprite16(0,0,0)
-`void sprite|16|32|64|(int id, float x, float y)`
+#### note: params in `[]` are optional. size refers to using either 8|16|32|64 sprite sizes. The values are 0,1,2,3
 
-Draws a Sprite with the given ID at the given x and y coordinates.
+`void sprite(int id, float x, float y, [int size])`
 
-`void sprite|16|32|64|(int id, float x, float y, float degr)`
+`void sprite(int id, float x, float y, float degr, [int size])`
 
-`void sprite|16|32|64|(int id, float x, float y, boolean clockwise)`
+`void sprite(int id, float x, float y, boolean clockwise, [int size])`
 
-`void sprite|16|32|64|(int id, float x, float y, boolean flipX, boolean flipY)`
+`void sprite(int id, float x, float y, boolean flipX, boolean flipY, int[size])`
 
 ## shape drawing 
 `void rect(float x, float y, float w, float h)`
