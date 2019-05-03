@@ -8,6 +8,8 @@ returns the current amount of sprites being drawn to the screen.
 ## Helper methods
 `void FPS()` 
 
+`void usePixels()` activates the shape drawing methods
+
 prints the frames per second to the terminal.
 
 ## Image methods
@@ -145,19 +147,21 @@ Draws a string of text to the screen given the x and y coordinates and with a se
 `void sprite(int id, float x, float y, boolean flipX, boolean flipY, int[size])`
 
 ## shape drawing 
-`void rect(float x, float y, float w, float h)`
+`void pixel(int x, int y)`
 
-`void rect(float x, float y, float w, float h, boolean fill)`
+`void pixel(int x, int y, int color)`
 
-`void circle(float x, float y, float r)`
+`void pixel(int x, int y, float[] color)`
 
-`void circle(float x, float y, float r, boolean fill)`
+`void rect(int x, int y, int w, int h)`
 
-`void triangle(float x1, float y1, float x2, float y2, float x3, float y3)`
+`void rect(int x, int y, int w, int h, boolean fill)`
 
-`void triangle(float x1, float y1, float x2, float y2, float x3, float y3, boolean fill)`
+`void circle(int x, int y, int r)`
 
-`void line(float x1, float y1, float x2, float y2)`
+`void circle(int x, int y, int r, boolean fill)`
+
+`void line(int x1, int y1, int x2, int y2)`
 
 ## Audio handling
 #### note: all audio `name` parameters auto-assume a `.wav` ending.
