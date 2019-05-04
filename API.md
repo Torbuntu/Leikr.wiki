@@ -195,6 +195,28 @@ Stops the file of the given fileName from playing.
 
 
 ## input handling
+
+#### Button enum for easier reference
+```
+BTN {
+        X,
+        A,
+        B,
+        Y,
+        LEFT_BUMPER,
+        RIGHT_BUMPER,
+        SELECT,
+        START,
+        UP,
+        RIGHT,
+        DOWN,
+        LEFT
+}
+```
+To use the enum, just pass it into any method asking for an `int` for a button ID:
+
+`if ( button(BTN.UP)) { doSomething() } `
+
 `boolean button(int button)`
 
 Returns true or false if the given button ID is pressed for a single controller.
