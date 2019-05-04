@@ -6,11 +6,9 @@
 returns the current amount of sprites being drawn to the screen. 
    
 ## Helper methods
-`void FPS()` 
+`void FPS()` prints the frames per second to the terminal.
 
 `void usePixels()` activates the shape drawing methods
-
-prints the frames per second to the terminal.
 
 ## Image methods
 
