@@ -58,11 +58,11 @@ draws the loaded map at the given x and y cordinates of the screen starting from
 
 draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
 
-`int mapGet(float x, float y)`
+`int mapGet(int x, int y)`
 
 gets the tile ID at the given x and y coordinates of the map (not the screen!).
 
-`void mapSet(float x, float y, int id)`
+`void mapSet(int x, int y, int id)`
 
 sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). 
 
@@ -193,6 +193,27 @@ Stops all playing audio (like looping music).
 
 Stops the file of the given fileName from playing.
 
+## Math Utils
+
+`float cos(float radians)` returns float based on radians.
+
+`float cosDeg(float deg)` returns float based on degress.
+
+`float sin(float radians)` returns sin based on radians.
+
+`float sinDeg(float deg)` returns sin based on degrees.
+
+`float ceil(float value)` returns ceiling given float value.
+
+`float floor(float value)` returns floor given float value.
+
+`int randInt(int range)` returns a random integer based on given integer range.
+
+`int randInt(int start, int end)` returns a random integer based on a start and end integer range.
+
+`float randFloat(float range)` returns a random float based on a float range.
+
+`float randFloat(float start, float end)` returns a random float based on a start and end float range.
 
 ## input handling
 
