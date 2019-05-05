@@ -145,6 +145,8 @@ Draws a string of text to the screen given the x and y coordinates and with a se
 `void sprite(int id, float x, float y, boolean flipX, boolean flipY, int[size])`
 
 ## shape drawing 
+`void clpx()` clears the pixel drawing screen.
+
 `void pixel(int x, int y)`
 
 `void pixel(int x, int y, int color)`
