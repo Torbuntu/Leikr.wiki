@@ -1,11 +1,10 @@
 # Leikr Engine API
 
 ## custom prop functions
-`int getUsedSprites() ` 
-
-returns the current amount of sprites being drawn to the screen. 
+`int getUsedSprites() ` returns the current amount of sprites being drawn to the screen. 
    
 ## Helper methods
+
 `void FPS()` prints the frames per second to the terminal.
 
 `void usePixels()` activates the shape drawing methods
@@ -13,66 +12,37 @@ returns the current amount of sprites being drawn to the screen.
 ## Image methods
 
 #### note: the image `name` parameter auto-assumes `.png` ending. 
-`void loadImages()`
+`void loadImages()` loads the images from the selected program's `Art` directory to be used.
 
-loads the images from the selected program's `Art` directory to be used.
+`void image(String name, float x, float y)` draws the image by name at the x and y coordinates.
 
-`void image(String name, float x, float y)`
+`void image(String name, float x, float y, float w, float h)` draws the image by name at the x and y coordinates with the size of the given width and height.
 
-draws the image by name at the x and y coordinates.
-
-`void image(String name, float x, float y, float w, float h)`
-
-draws the image by name at the x and y coordinates with the size of the given width and height.
-
-`void image(String name, float x, float y, float w, float h, boolean flipv)`
-
-draws the image by name at the x and y coordinates with the size of the given width and height and if flipv is `true` it will flip the image.
-
+`void image(String name, float x, float y, float w, float h, boolean flipv)` draws the image by name at the x and y coordinates with the size of the given width and height and if flipv is `true` it will flip the image.
 
 
 ## Map methods
 #### note: the `map` parameter auto-assumes a `.tmx` ending.
 
-`void loadMap(String map)`
+`void loadMap(String map)` loads the map with the given name.
 
-loads the map with the given name.
+`void map()` draws the loaded map at the default coordinates of x=0,y=0. 
 
-`void map()`
+`void map(int x, int y)` draws the loaded map at the given x and y coordinates (in the top left).
 
-draws the loaded map at the default coordinates of x=0,y=0. 
+`void map(int x, int y, int layer)` draws the loaded map's given layer at the given x and y coordinates (in the top left).
 
-`void map(int x, int y)`
+`void map(int x, int y, int sx, int sy, int w, int h)` draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
 
-draws the loaded map at the given x and y coordinates (in the top left).
+`void map(int x, int y, int sx, int sy, int w, int h, int layer)` draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
 
-`void map(int x, int y, int layer)`
+`int mapGet(int x, int y)` gets the tile ID at the given x and y coordinates of the map (not the screen!).
 
-draws the loaded map's given layer at the given x and y coordinates (in the top left).
+`void mapSet(int x, int y, int id)` sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). 
 
-`void map(int x, int y, int sx, int sy, int w, int h)`
+`int getMapHeight()` gets the loaded map's height.
 
-draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
-
-`void map(int x, int y, int sx, int sy, int w, int h, int layer)`
-
-draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
-
-`int mapGet(int x, int y)`
-
-gets the tile ID at the given x and y coordinates of the map (not the screen!).
-
-`void mapSet(int x, int y, int id)`
-
-sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). 
-
-`int getMapHeight()`
-
-gets the loaded map's height.
-
-`int getMapWidth()`
-
-gets the loaded map's width.
+`int getMapWidth()` gets the loaded map's width.
 
 ## color methods
 #### note: There are a number of predefined color's with int ID's. They are subject to change in later versions.
@@ -95,45 +65,26 @@ gets the loaded map's width.
 15 = CORAL
 16+ = BLACK
 ```
-`void drawColor(int color)`
+`void drawColor(int color)` sets the color for the shape drawing methods with the given ID.
 
-sets the color for the shape drawing methods with the given ID.
+`void drawColor(float r, float gr, float b)` sets the color for the shape drawing methods with the given rgb float values.
 
-`void drawColor(float r, float gr, float b)`
+`void bgColor(int color)` Sets the background color of the screen given the color ID.
 
-sets the color for the shape drawing methods with the given rgb float values.
+`void bgColor(float r, float gr, float b)` Sets the background color of the screen given the rgb color values.
 
-`void bgColor(int color)`
-
-Sets the background color of the screen given the color ID.
-
-`void bgColor(float r, float gr, float b)`
-
-Sets the background color of the screen given the rgb color values.
-
-`void bgColor(float[] color)`
-
-Sets the background color of the screen given an array of rgb values.
+`void bgColor(float[] color)` Sets the background color of the screen given an array of rgb values.
 
 ## text methods
-`void text(String text, float x, float y, int color)`
+`void text(String text, float x, float y, int color)` Draws a string of text at the given x and y coordinates with the given color ID.
 
-Draws a string of text at the given x and y coordinates with the given color ID.
+`void text(String text, float x, float y, float[] color)` Draws a string of text to the screen given the x and y coordinates with the given array of rgb values.
 
-`void text(String text, float x, float y, float[] color)`
+`void text(String text, float x, float y, float width, int color)` Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.
 
-Draws a string of text to the screen given the x and y coordinates with the given array of rgb values.
-
-`void text(String text, float x, float y, float width, int color)`
-
-Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.
-
-`void text(String text, float x, float y, float width, float[] color)`
-
-Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.
+`void text(String text, float x, float y, float width, float[] color)` Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.
 
 ## sprites
-
 #### note: params in `[]` are optional. size refers to using either 8|16|32|64 sprite sizes. The values are 0,1,2,3
 
 `void sprite(int id, float x, float y, [int size])`
@@ -165,13 +116,9 @@ Draws a string of text to the screen given the x and y coordinates and with a se
 
 ## Audio handling
 #### note: all audio `name` parameters auto-assume a `.wav` ending.
-`void sfx(String name)`
+`void sfx(String name)` Plays a sound fx with the given name.
 
-Plays a sound fx with the given name.
-
-`void sfx(String name, float vol, float pit, float pan)`
-
-Plays a sound fx with the given name, volume, pitch, and pan.
+`void sfx(String name, float vol, float pit, float pan)` Plays a sound fx with the given name, volume, pitch, and pan.
 from the libgdx Sound docs:
 ```
 volume - the volume in the range [0,1]
@@ -179,21 +126,13 @@ pitch - the pitch multiplier, 1 == default, >1 == faster, <1 == slower, the valu
 pan - panning in the range -1 (full left) to 1 (full right). 0 is center position.
 ```
 
-`void music(String name)`
+`void music(String name)` Plays a music file with the given name.
 
-Plays a music file with the given name.
+`void music(String name, boolean loop)` Plays a music file with the given name, and boolean for if the music should loop.
 
-`void music(String name, boolean loop)`
+`void stopAllMusic()` Stops all playing audio (like looping music).
 
-Plays a music file with the given name, and boolean for if the music should loop.
-
-`void stopAllMusic()`
-
-Stops all playing audio (like looping music).
-
-`void stopMusic(String fileName)`
-
-Stops the file of the given fileName from playing.
+`void stopMusic(String fileName)` Stops the file of the given fileName from playing.
 
 ## Math Utils
 
@@ -218,7 +157,7 @@ Stops the file of the given fileName from playing.
 `float randFloat(float start, float end)` returns a random float based on a start and end float range.
 
 ## input handling
-
+#### Note: All input to `key(String key)` method must be a String in the Start Case (initial letter capitalized) otherwise true will be returned regardless. 
 #### Button enum for easier reference
 ```
 BTN {
@@ -240,28 +179,17 @@ To use the enum, just pass it into any method asking for an `int` for a button I
 
 `if ( button(BTN.UP)) { doSomething() } `
 
-`boolean button(int button)`
+`boolean button(int button)` Returns true or false if the given button ID is pressed for a single controller.
 
-Returns true or false if the given button ID is pressed for a single controller.
+`boolean button(int button, int player)` Returns true or false if the given button ID is pressed for the given player (0 or 1).
 
-`boolean button(int button, int player)`
+`boolean key(String key)` Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  
 
-Returns true or false if the given button ID is pressed for the given player (0 or 1).
+`@Override public boolean keyDown(int keyCode)` Override this method to receive an event if a key is pressed down.
 
-`boolean key(String key)`
+`@Override public boolean keyUp(int keyCode)` Override this method to receive an event if a key is released.
 
-Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`
-
-`@Override public boolean keyDown(int keyCode)`
-
-Override this method to receive an event if a key is pressed down.
-
-`@Override public boolean keyUp(int keyCode)`
-Override this method to receive an event if a key is released.
-
-`@Override public boolean keyTyped(char character)`
-
-Override this method to receive an event of which character is typed on a keyboard.
+`@Override public boolean keyTyped(char character)` Override this method to receive an event of which character is typed on a keyboard.
 
 `@Override public boolean touchDown(int screenX, int screenY, int pointer, int button)`
 
