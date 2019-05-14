@@ -89,6 +89,14 @@ For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.g
 
 `void text(String text, float x, float y, float width, float[] color)` Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.
 
+`void text(String text, float x, float y, float width, int align, int color)` Same as above but with a horizontal alignment integer.
+```
+text("hello", 0, 80, 240, 1, 1)
+```
+This will draw "hello" in the middle of the screen with white text.
+
+`void text(String text, float x, float y, float width, int align, float[] color)` Same as above but with a float array for colors.
+
 ## sprites
 #### note: params in `[]` are optional. size refers to using either 8|16|32|64 sprite sizes. The values are 0,1,2,3
 
