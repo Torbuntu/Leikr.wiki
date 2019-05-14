@@ -19,7 +19,7 @@ In each program in the `Programs/` directory there should be a file called `prog
 
 `author` the author of the program
 
-`engine` currently this is set by default to groovy, but when other engines are available (Jython, Jruby, Kotlin etc...) then this can be a way to show users the type of code used to make the program.
+`version` The version String of your program.
 
 `players` a numerical value of how many players can use the program.
 
