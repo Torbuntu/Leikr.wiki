@@ -1,9 +1,9 @@
 # Contents
 **[[Home]]**
+* [[API]]
 * **Properties**
   * [[program.properties]]
   * [[system.properties]]
-* [[API]]
 * **Guides**
   * [[Hello, World!]]
   * [[Controllers]]
