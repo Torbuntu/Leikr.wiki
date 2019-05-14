@@ -1,5 +1,10 @@
 # Leikr Engine API
 
+#### Note: 
+
+`screen` This object contains all the screen drawing API methods for drawing shapes, maps, sprites, and images. The use case is typically for passing it into non-main class methods. 
+For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.groovy` has a `triangle(x1, y1, x2, y2, x3, y3)` method, you can pass `screen` in to use the `screen.line()` method to implement the three lines without having to do it on the main render method. So it would then look like `Shape.triangle(screen, x1, y1, x2, y2, x3, y3)` inside the `render()` method on `main.groovy`
+
 ## custom prop functions
 `int getUsedSprites() ` returns the current amount of sprites being drawn to the screen. 
    
