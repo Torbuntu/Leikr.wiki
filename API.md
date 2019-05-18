@@ -125,6 +125,8 @@ This will draw "hello" in the middle of the screen with white text.
 
 `void circle(int x, int y, int r, boolean fill)`
 
+`void triangle(int x, int y, int x2, int y2, int x3, int y3)` 
+
 `void line(int x1, int y1, int x2, int y2)`
 
 ## Audio handling
