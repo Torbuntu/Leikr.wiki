@@ -27,9 +27,12 @@ If you start up the program and see this message, it either means you have no co
 
 If you see this, then your controller is ready to be mapped!
 
-![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/connection.png?raw=true)
+![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/connected.png?raw=true)
 
-Follow the directions by pressing the buttons you'd like to map to each input. 
+Follow the directions by pressing the buttons you'd like to map to each input. You'll see an indicator each button you press:
+
+![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/select_x.png?raw=true)
+
 
 You can also see the keyboard values (default mapped) by pressing the keys at any time.
 ```
