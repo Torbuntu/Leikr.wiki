@@ -8,7 +8,7 @@ Firstly, be aware that pixel drawing is an opt-in feature in Leikr. This is not 
 
 To opt-in to pixel and shape drawing simply run the `usePixels()` method in your main program's `create()` method.
 
-```
+```java
 class MyGame extends leikr.Engine{
 ...
     void create(){
@@ -22,7 +22,7 @@ Once active, you now have access to using all of the [shape and pixel drawing me
 
 The easiest method to use to get started drawing is the simple `pixel(int x, int y)` method. Doing exactly as you'd expect. It draws a single pixel at the given x and y coordinates. But before doing that, we need to select a color to draw with! That is where the `drawColor(int color)` method comes in. So lets first start by setting our [color](https://github.com/Torbuntu/Leikr/wiki/API#note-there-are-a-number-of-predefined-colors-with-int-ids-they-are-subject-to-change-in-later-versions)
 
-```
+```java
 void render(){
     drawColor(2)
     pixel(120, 80)
@@ -35,7 +35,7 @@ I chose the color 2, which is red, then drew the pixel at around the middle of t
 
 As exciting as this is, it literally isn't much to look at is it... Lets make it better. Firstly, there is an extended pixel method which takes a color int! So lets clean up and use that instead of the two separate methods. For brevity. 
 
-```
+```java
 class MyGame extends leikr.Engine {
 
     void create(){
@@ -52,7 +52,7 @@ class MyGame extends leikr.Engine {
 
 So nice. Now, we should try some of the other methods! We have at our disposal rect, circle, triangle and line. Lets use each one and see what happens!
 
-```
+```java
 class MyGame extends leikr.Engine {
 
     void create(){
@@ -86,7 +86,7 @@ Running this gives some really fun results!
 
 But this is still just drawing pictures. Lets try and make some movement! Lets make one of those two circle bounce a little. To do that, lets just make a y variable and a sy variable (for speed), and adjust them with some if statements.
 
-```
+```java
 class MyGame extends leikr.Engine {
 
     int y, sy
@@ -127,7 +127,7 @@ Using the if statements, it should make the ball appear to go back and forth. Li
 
 hm... That doesn't look right. But then again, it is doing what we said. The problem is that the screen isn't being cleaned every frame, so the circle keeps printing more and more! Thankfully we have a method to deal with this, called `clpx()` Dropping that at the beginning of our `render()` method will make sure the screen cleans up before new drawing each frame.
 
-```
+```java
 class MyGame extends leikr.Engine {
 
     int y, sy
