@@ -33,7 +33,7 @@ It should look like this:
 
 Lets break this down. The first line is the initial creation of the program. 
 
-```
+```java
 class NewProgram extends leikr.Engine {
 ...
 }
@@ -43,7 +43,7 @@ This is what Leikr first reads when it tries to pull in the program. `class` is 
 
 `extends leikr.Engine` This line is saying that your class is a part of the `leikr.Engine`, this is how Leikr knows that your program has access to the `leikr.Engine`'s API (methods for interacting with the system). 
 
-```
+```java
 void create(){}
 void update(float delta){}
 void render(){}
@@ -66,7 +66,7 @@ A handful of the API will only work when run in the `render()` method. This is b
 
 Inside your render method, to print text simply use the `text()` method as such:
 
-```
+```java
 void render() {
     text("Hello, World!", 60, 80, 1)
 }
