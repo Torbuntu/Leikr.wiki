@@ -11,7 +11,7 @@ The information window on the bottom displays some helpful info about the hiligh
 * Players - The number of players the program supports.
 * Version - The version of the current program.
 
-if you press the left or right arrow (or buttons if you have a [[controller]] set up) the information window will slide to an `about` screen displaying more information describing the selected program.
+if you press the left or right arrow (or buttons if you have a [[controllers]] set up) the information window will slide to an `about` screen displaying more information describing the selected program.
 
 ![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/about.png?raw=true)
 
