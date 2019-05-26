@@ -2,23 +2,7 @@
 
 Leikr offers a really easy way to get going with drawing with pixels and shapes. This can be very fun for making doodles or abstract animations, particle fx, or even for outlining sprites and objects in the code for debugging! 
 
-#### Note
-
-Firstly, be aware that pixel drawing is an opt-in feature in Leikr. This is not activated by default. Simply because we don't need to have the infrastructure that runs these methods active if we aren't going to use them.
-
-To opt-in to pixel and shape drawing simply run the `usePixels()` method in your main program's `create()` method.
-
-```java
-class MyGame extends leikr.Engine{
-...
-    void create(){
-        usePixels()
-    }
-...
-}
-```
-
-Once active, you now have access to using all of the [shape and pixel drawing methods.](https://github.com/Torbuntu/Leikr/wiki/API#shape-drawing)
+The quickest way to get started is to look through the API on [shape and pixel drawing methods.](https://github.com/Torbuntu/Leikr/wiki/API#shape-drawing)
 
 The easiest method to use to get started drawing is the simple `pixel(int x, int y)` method. Doing exactly as you'd expect. It draws a single pixel at the given x and y coordinates. But before doing that, we need to select a color to draw with! That is where the `drawColor(int color)` method comes in. So lets first start by setting our [color](https://github.com/Torbuntu/Leikr/wiki/API#note-there-are-a-number-of-predefined-colors-with-int-ids-they-are-subject-to-change-in-later-versions)
 
@@ -39,10 +23,8 @@ As exciting as this is, it literally isn't much to look at is it... Lets make it
 class MyGame extends leikr.Engine {
 
     void create(){
-        usePixels()
     }
-    void update(float delta){
-        
+    void update(float delta){    
     }
     void render(){	
         pixel(120, 80, 2)
@@ -56,7 +38,6 @@ So nice. Now, we should try some of the other methods! We have at our disposal r
 class MyGame extends leikr.Engine {
 
     void create(){
-        usePixels()
     }
     void update(float delta){        
     }
@@ -94,7 +75,6 @@ class MyGame extends leikr.Engine {
     void create(){
     	y = 20
     	sy = 1
-        usePixels()
     }
     void update(float delta){
         if(y >= 30 && sy == 1) sy = -1
@@ -135,7 +115,6 @@ class MyGame extends leikr.Engine {
     void create(){
     	y = 20
     	sy = 1
-        usePixels()
     }
     void update(float delta){
         if(y >= 30 && sy == 1) sy = -1
