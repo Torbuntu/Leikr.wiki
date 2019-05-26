@@ -12,8 +12,6 @@ For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.g
 
 `void FPS()` prints the frames per second to the terminal.
 
-`void usePixels()` activates the shape drawing methods
-
 ## Image methods
 
 #### note: the image `name` parameter auto-assumes `.png` ending. 
@@ -106,9 +104,19 @@ This will draw "hello" in the middle of the screen with white text.
 
 `void sprite(int id, float x, float y, boolean clockwise, [int size])`
 
-`void sprite(int id, float x, float y, boolean flipX, boolean flipY, int[size])`
+`void sprite(int id, float x, float y, boolean flipX, boolean flipY, [int size])`
 
-## shape drawing 
+`void spriteSc(int id, float x, float y, float scale)` 
+
+`void spriteSc(int id, float x, float y, float scaleX, float scaleY)`
+
+`void spriteSc(int id, float x, float y, float scaleX, float scaleY, float degr)`
+
+`void spriteSc(int id, float x, float y, float scaleX, float scaleY, boolean flipX, boolean flipY)`
+
+## shape drawing. 
+
+#### note: These calls can get very heavy on resources if called too many times. 
 `void clpx()` clears the pixel drawing screen.
 
 `void pixel(int x, int y)`
