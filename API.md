@@ -15,133 +15,142 @@ For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.g
 ## Image methods
 
 #### note: the image `name` parameter auto-assumes `.png` ending. 
-`void loadImages()` loads the images from the selected program's `Art` directory to be used.
-
-`void image(String name, float x, float y)` draws the image by name at the x and y coordinates.
-
-`void image(String name, float x, float y, float w, float h)` draws the image by name at the x and y coordinates with the size of the given width and height.
-
-`void image(String name, float x, float y, float w, float h, boolean flipv)` draws the image by name at the x and y coordinates with the size of the given width and height and if flipv is `true` it will flip the image.
-
+| Image API | |
+|----|----|
+|`void loadImages()`| loads the images from the selected program's `Art` directory to be used.|
+|`void image(String name, float x, float y)`| draws the image by name at the x and y coordinates.|
+|`void image(String name, float x, float y, float w, float h)`| draws the image by name at the x and y coordinates with the size of the given width and height.|
+|`void image(String name, float x, float y, float w, float h, boolean flipv)` |draws the image by name at the x and y coordinates with the size of the given width and height and if flipv is `true` it will flip the image.|
 
 ## Map methods
 #### note: the `map` parameter auto-assumes a `.tmx` ending.
-
-`void loadMap(String map)` loads the map with the given name.
-
-`void map()` draws the loaded map at the default coordinates of x=0,y=0. 
-
-`void map(int x, int y)` draws the loaded map at the given x and y coordinates (in the top left).
-
-`void map(int x, int y, int layer)` draws the loaded map's given layer at the given x and y coordinates (in the top left).
-
-`void map(int x, int y, int sx, int sy, int w, int h)` draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
-
-`void map(int x, int y, int sx, int sy, int w, int h, int layer)` draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.
-
-`int mapGet(int x, int y)` gets the tile ID at the given x and y coordinates of the map (not the screen!).
-
-`void mapSet(int x, int y, int id)` sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). 
-
-`int getMapHeight()` gets the loaded map's height.
-
-`int getMapWidth()` gets the loaded map's width.
+| Map API | |
+|----|----|
+|`void loadMap(String map)`| loads the map with the given name.|
+|`void map()`| draws the loaded map at the default coordinates of x=0,y=0. |
+|`void map(int x, int y)`| draws the loaded map at the given x and y coordinates (in the top left).|
+|`void map(int x, int y, int layer)`| draws the loaded map's given layer at the given x and y coordinates (in the top left).|
+|`void map(int x, int y, int sx, int sy, int w, int h)`| draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.|
+|`void map(int x, int y, int sx, int sy, int w, int h, int layer)`| draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.|
+|`int mapGet(int x, int y)`| gets the tile ID at the given x and y coordinates of the map (not the screen!).|
+|`void mapSet(int x, int y, int id)`| sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). |
+|`int getMapHeight()`| gets the loaded map's height.|
+|`int getMapWidth()`| gets the loaded map's width.|
 
 ## color methods
 #### note: There are a number of predefined color's with int ID's. They are subject to change in later versions.
-```
-0 = BLACK
-1 = WHITE
-2 = RED
-3 = GREEN
-4 = BLUE
-5 = YELLOW
-6 = BROWN
-7 = MAGENTA
-8 = CYAN
-9 = TEAL
-10 = TAN
-11 = FOREST
-12 = PINK
-13 = ORANGE
-14 = PURPLE
-15 = CORAL
-16+ = BLACK
-```
-`void drawColor(int color)` sets the color for the shape drawing methods with the given ID.
 
-`void drawColor(float r, float gr, float b)` sets the color for the shape drawing methods with the given rgb float values.
+| ID | Name|
+|----|----|
+|  0 | BLACK |
+|  1 | BLUE |
+|  2 | BROWN |
+|  3 | CHARTREUSE |
+|  4 | CLEAR |
+|  5 | CORAL |
+|  6 | CYAN |
+|  7 | DARK_GRAY |
+|  8 | FIREBRICK |
+|  9 | FOREST |
+| 10 | GOLD |
+| 11 | GOLDENROD |
+| 12 | GRAY |
+| 13 | GREEN |
+| 14 | LIGHT_GRAY |
+| 15 | LIME |
+| 16 | MAGENTA |
+| 17 | MAROON |
+| 18 | NAVY |
+| 19 | OLIVE |
+| 20 | ORANGE |
+| 21 | PINK |
+| 22 | PURPLE |
+| 23 | RED |
+| 24 | ROYAL |
+| 25 | SALMON |
+| 26 | SCARLET |
+| 27 | SKY |
+| 28 | SLATE |
+| 29 | TAN |
+| 30 | TEAL |
+| 31 | VIOLET |
+| 32 | WHITE |
+| 33 | YELLOW |
+|34+ | BLACK |
 
-`void bgColor(int color)` Sets the background color of the screen given the color ID.
-
-`void bgColor(float r, float gr, float b)` Sets the background color of the screen given the rgb color values.
-
-`void bgColor(float[] color)` Sets the background color of the screen given an array of rgb values.
+| Color API | |
+|----|----|
+|`void drawColor(int color)`| sets the color for the shape drawing methods with the given ID.|
+|`void drawColor(float r, float gr, float b)`| sets the color for the shape drawing methods with the given rgb float values.|
+|`void bgColor(int color)`| Sets the background color of the screen given the color ID.|
+|`void bgColor(float r, float gr, float b)`| Sets the background color of the screen given the rgb color values.|
+|`void bgColor(float[] color)`| Sets the background color of the screen given an array of rgb values.|
 
 ## text methods
-`void text(String text, float x, float y, int color)` Draws a string of text at the given x and y coordinates with the given color ID.
 
-`void text(String text, float x, float y, float[] color)` Draws a string of text to the screen given the x and y coordinates with the given array of rgb values.
+| Text API | |
+|----|----|
+|`void text(String text, float x, float y, int color)`| Draws a string of text at the given x and y coordinates with the given color ID.|
+|`void text(String text, float x, float y, float[] color)`| Draws a string of text to the screen given the x and y coordinates with the given array of rgb values.|
+|`void text(String text, float x, float y, float width, int color)`| Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.|
+|`void text(String text, float x, float y, float width, float[] color)`| Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.|
+|`void text(String text, float x, float y, float width, int align, int color)`| Same as above but with a horizontal alignment integer. (see T) |
+|`void text(String text, float x, float y, float width, int align, float[] color)` Same as above but with a float array for colors.|
 
-`void text(String text, float x, float y, float width, int color)` Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.
-
-`void text(String text, float x, float y, float width, float[] color)` Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.
-
-`void text(String text, float x, float y, float width, int align, int color)` Same as above but with a horizontal alignment integer.
-```
+###### T
+```Java
 text("hello", 0, 80, 240, 1, 1)
 ```
 This will draw "hello" in the middle of the screen with white text.
 
-`void text(String text, float x, float y, float width, int align, float[] color)` Same as above but with a float array for colors.
-
 ## sprites
 #### note: params in `[]` are optional. size refers to using either 8|16|32|64 sprite sizes. The values are 0,1,2,3
 
-`void sprite(int id, float x, float y, [int size])`
-
-`void sprite(int id, float x, float y, float degr, [int size])`
-
-`void sprite(int id, float x, float y, boolean clockwise, [int size])`
-
-`void sprite(int id, float x, float y, boolean flipX, boolean flipY, [int size])`
-
-`void spriteSc(int id, float x, float y, float scale)` 
-
-`void spriteSc(int id, float x, float y, float scaleX, float scaleY)`
-
-`void spriteSc(int id, float x, float y, float scaleX, float scaleY, float degr)`
-
-`void spriteSc(int id, float x, float y, float scaleX, float scaleY, boolean flipX, boolean flipY)`
+| Sprite API | |
+|----|----|
+|`void sprite(int id, float x, float y, [int size])`| |
+|`void sprite(int id, float x, float y, float degr, [int size])`| |
+|`void sprite(int id, float x, float y, boolean clockwise, [int size])`| |
+|`void sprite(int id, float x, float y, boolean flipX, boolean flipY, [int size])`| |
+|`void spriteSc(int id, float x, float y, float scale)` | |
+|`void spriteSc(int id, float x, float y, float scaleX, float scaleY)`| |
+|`void spriteSc(int id, float x, float y, float scaleX, float scaleY, float degr)`| |
+|`void spriteSc(int id, float x, float y, float scaleX, float scaleY, boolean flipX, boolean flipY)`| |
+|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths)` | |
+|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, boolean loop)` | |
+|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size)` | |
+|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size, boolean loop)` | |
+|`void spriteAnim(Animation sprite, float x, float y)` | |
 
 ## shape drawing. 
 
 #### note: These calls can get very heavy on resources if called too many times. 
-`void clpx()` clears the pixel drawing screen.
 
-`void pixel(int x, int y)`
-
-`void pixel(int x, int y, int color)`
-
-`void pixel(int x, int y, float[] color)`
-
-`void rect(int x, int y, int w, int h)`
-
-`void rect(int x, int y, int w, int h, boolean fill)`
-
-`void circle(int x, int y, int r)`
-
-`void circle(int x, int y, int r, boolean fill)`
-
-`void triangle(int x, int y, int x2, int y2, int x3, int y3)` 
-
-`void line(int x1, int y1, int x2, int y2)`
+| Shape Drawing API | |
+|----|----|
+|`void pixel(int colorID, int x, int y)`| |
+|`void rect(int x, int y, int w, int h)`| |
+|`void rect(int x, int y, int w, int h, boolean fill)`| |
+|`void circle(int x, int y, int r)`| |
+|`void circle(int x, int y, int r, boolean fill)`| |
+|`void triangle(int x, int y, int x2, int y2, int x3, int y3)` | |
+|`void line(int x1, int y1, int x2, int y2)`| |
 
 ## Audio handling
 #### note: all audio `name` parameters auto-assume a `.wav` ending.
-`void sfx(String name)` Plays a sound fx with the given name.
 
-`void sfx(String name, float vol, float pit, float pan)` Plays a sound fx with the given name, volume, pitch, and pan.
+| Audio API | |
+|----|----|
+|`void sfx(String name)`| Plays a sound fx with the given name.|
+|`void sfx(String name, float vol, float pit, float pan)`| Plays a sound fx with the given name, volume, pitch, and pan. (See A) |
+|`void music(String name)`| Plays a music file with the given name.|
+|`void music(String name, boolean loop)`| Plays a music file with the given name, and boolean for if the music should loop. |
+|`void stopAllMusic()`| Stops all playing audio (like looping music).|
+|`void stopMusic(String fileName)`| Stops the file of the given fileName from playing.|
+
+
+###### A
+
 from the libgdx Sound docs:
 ```
 volume - the volume in the range [0,1]
@@ -149,35 +158,19 @@ pitch - the pitch multiplier, 1 == default, >1 == faster, <1 == slower, the valu
 pan - panning in the range -1 (full left) to 1 (full right). 0 is center position.
 ```
 
-`void music(String name)` Plays a music file with the given name.
-
-`void music(String name, boolean loop)` Plays a music file with the given name, and boolean for if the music should loop.
-
-`void stopAllMusic()` Stops all playing audio (like looping music).
-
-`void stopMusic(String fileName)` Stops the file of the given fileName from playing.
-
 ## Math Utils
-
-`float cos(float radians)` returns float based on radians.
-
-`float cosDeg(float deg)` returns float based on degress.
-
-`float sin(float radians)` returns sin based on radians.
-
-`float sinDeg(float deg)` returns sin based on degrees.
-
-`float ceil(float value)` returns ceiling given float value.
-
-`float floor(float value)` returns floor given float value.
-
-`int randInt(int range)` returns a random integer based on given integer range.
-
-`int randInt(int start, int end)` returns a random integer based on a start and end integer range.
-
-`float randFloat(float range)` returns a random float based on a float range.
-
-`float randFloat(float start, float end)` returns a random float based on a start and end float range.
+| Math API | |
+|----|----|
+|`float cos(float radians)`| returns float based on radians.|
+|`float cosDeg(float deg)`| returns float based on degress.|
+|`float sin(float radians)`| returns sin based on radians.|
+|`float sinDeg(float deg)`| returns sin based on degrees.|
+|`float ceil(float value)`| returns ceiling given float value.|
+|`float floor(float value)`| returns floor given float value.|
+|`int randInt(int range)`| returns a random integer based on given integer range.|
+|`int randInt(int start, int end)`| returns a random integer based on a start and end integer range.|
+|`float randFloat(float range)`| returns a random float based on a float range.|
+|`float randFloat(float start, float end)`| returns a random float based on a start and end float range.|
 
 ## input handling
 #### Note: All input to `key(String key)` method must be a String in the Start Case (initial letter capitalized) otherwise true will be returned regardless. 
@@ -199,27 +192,31 @@ BTN {
 }
 ```
 To use the enum, just pass it into any method asking for an `int` for a button ID:
+```Java
+if ( button(BTN.UP)) { doSomething() } 
+```
 
-`if ( button(BTN.UP)) { doSomething() } `
 
-`boolean button(int button)` Returns true or false if the given button ID is pressed for a single controller.
+| Input API | |
+|----|----|
+|`boolean button(int button)` |Returns true or false if the given button ID is pressed for a single controller.|
+|`boolean button(int button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
+|`boolean key(String key)`| Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
+|`@Override public boolean keyDown(int keyCode)` |Override this method to receive an event if a key is pressed down.|
+|`@Override public boolean keyUp(int keyCode)` |Override this method to receive an event if a key is released.|
+|`@Override public boolean keyTyped(char character)`| Override this method to receive an event of which character is typed on a keyboard.|
+|`@Override public boolean touchDown(int screenX, int screenY, int pointer, int button)`||
+|`@Override public boolean touchUp(int screenX, int screenY, int pointer, int button)`||
+|`@Override public boolean touchDragged(int screenX, int screenY, int pointer)`||
+|`@Override public boolean mouseMoved(int screenX, int screenY)`||
+|`@Override public boolean scrolled(int amount)` ||
 
-`boolean button(int button, int player)` Returns true or false if the given button ID is pressed for the given player (0 or 1).
 
-`boolean key(String key)` Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  
 
-`@Override public boolean keyDown(int keyCode)` Override this method to receive an event if a key is pressed down.
 
-`@Override public boolean keyUp(int keyCode)` Override this method to receive an event if a key is released.
+## Experimental 
 
-`@Override public boolean keyTyped(char character)` Override this method to receive an event of which character is typed on a keyboard.
-
-`@Override public boolean touchDown(int screenX, int screenY, int pointer, int button)`
-
-`@Override public boolean touchUp(int screenX, int screenY, int pointer, int button)`
-
-`@Override public boolean touchDragged(int screenX, int screenY, int pointer)`
-
-`@Override public boolean mouseMoved(int screenX, int screenY)`
-
-`@Override public boolean scrolled(int amount)` 
+| Experimental API | |
+|----|----|
+|`void clip(float x, float y, float w, float h)`| Clips the view to a given x,y coordinate and a given width and height |
+|`void clip()` | Removes any set clip |
