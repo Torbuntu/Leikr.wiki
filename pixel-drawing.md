@@ -4,20 +4,19 @@ Leikr offers a really easy way to get going with drawing with pixels and shapes.
 
 The quickest way to get started is to look through the API on [shape and pixel drawing methods.](https://github.com/Torbuntu/Leikr/wiki/API#shape-drawing)
 
-The easiest method to use to get started drawing is the simple `pixel(int x, int y)` method. Doing exactly as you'd expect. It draws a single pixel at the given x and y coordinates. But before doing that, we need to select a color to draw with! That is where the `drawColor(int color)` method comes in. So lets first start by setting our [color](https://github.com/Torbuntu/Leikr/wiki/API#note-there-are-a-number-of-predefined-colors-with-int-ids-they-are-subject-to-change-in-later-versions)
+The easiest method to use to get started drawing is the simple `pixel(int colorID, int x, int y)` method. Doing exactly as you'd expect. It draws a single pixel at the given x and y coordinates with the given color. But before doing that, we need to select a color to draw with! So lets first start by setting our [color](https://github.com/Torbuntu/Leikr/wiki/API#note-there-are-a-number-of-predefined-colors-with-int-ids-they-are-subject-to-change-in-later-versions)
 
 ```java
 void render(){
-    drawColor(2)
-    pixel(120, 80)
+    pixel(23, 120, 80)
 }
 ```
 
-I chose the color 2, which is red, then drew the pixel at around the middle of the screen. If we run this program, we should have results!
+I chose the color 23, which is red, then drew the pixel at around the middle of the screen. If we run this program, we should have results!
 
 ![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/pixel_red.png?raw=true)
 
-As exciting as this is, it literally isn't much to look at is it... Lets make it better. Firstly, there is an extended pixel method which takes a color int! So lets clean up and use that instead of the two separate methods. For brevity. 
+As exciting as this is, it literally isn't much to look at is it... Here is a runnable complete program that simply puts a red pixel on the screen.
 
 ```java
 class MyGame extends leikr.Engine {
@@ -27,7 +26,7 @@ class MyGame extends leikr.Engine {
     void update(float delta){    
     }
     void render(){	
-        pixel(120, 80, 2)
+        pixel(23, 120, 80)
     }	
 }
 ```
@@ -42,9 +41,9 @@ class MyGame extends leikr.Engine {
     void update(float delta){        
     }
     void render(){	
-	pixel(120, 80, 2)
+	pixel(23, 120, 80)
 		
-	drawColor(2) //only pixel takes a color, so we set red for the following
+	drawColor(23) //only pixel takes a color, so we set red for the following
 	rect(10, 100, 45, 45)
 	rect(60, 100, 45, 45, true) // full rect
 		
@@ -82,7 +81,7 @@ class MyGame extends leikr.Engine {
         y += sy
     }
     void render(){	
-	pixel(120, 80, 2)
+	pixel(23, 120, 80)
 		
 	drawColor(2) //only pixel takes a color, so we set red for the following
 	rect(10, 100, 45, 45)
@@ -123,7 +122,7 @@ class MyGame extends leikr.Engine {
     }
     void render(){	
         clpx()
-	pixel(120, 80, 2)
+	pixel(23, 120, 80)
 		
 	drawColor(2) //only pixel takes a color, so we set red for the following
 	rect(10, 100, 45, 45)
