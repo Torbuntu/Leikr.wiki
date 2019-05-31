@@ -1,0 +1,3 @@
+The sandbox is applied when Leikr is ran by one of the scripts in the release zip, or if you run `java -jar Leikr-x.x.x.jar release` 
+
+The sandbox is just a Java Security Policy which attempts to restrict Leikr to only be able to access its own directory and files. This way, if you run a program from another untrusted user, and it happens to attempt something fishy, it won't be able to do it to anything outside of your Leikr directories. 
