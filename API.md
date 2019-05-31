@@ -32,10 +32,14 @@ For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.g
 |`void map(int x, int y, int layer)`| draws the loaded map's given layer at the given x and y coordinates (in the top left).|
 |`void map(int x, int y, int sx, int sy, int w, int h)`| draws the loaded map at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.|
 |`void map(int x, int y, int sx, int sy, int w, int h, int layer)`| draws the loaded map's given layer at the given x and y cordinates of the screen starting from the given map sx and sy coordinates with the given width and height.|
-|`int mapGet(int x, int y)`| gets the tile ID at the given x and y coordinates of the map (not the screen!).|
-|`void mapSet(int x, int y, int id)`| sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen!). |
+|`int mapGet(int x, int y)`| gets the tile ID at the given x and y coordinates of the map (not the screen! See M)|
+|`void mapSet(int x, int y, int id)`| sets a new tile of the given id on the map at the given x and y coordinates of the map (not the screen! See M). |
 |`int getMapHeight()`| gets the loaded map's height.|
 |`int getMapWidth()`| gets the loaded map's width.|
+
+###### M
+
+mapGet and mapSet use integer coordinates based on the id grid of the map, not the rendered map. So to check the ID if the tile at the top left of the screen, you check for tile 0,0. If you are using 8x8 tiles for the map, then the tile to the right, 8 pixels over in the view, will be 1,0. 
 
 ## color methods
 #### note: There are a number of predefined color's with int ID's. They are subject to change in later versions.
@@ -110,7 +114,6 @@ This will draw "hello" in the middle of the screen with white text.
 |----|----|
 |`void sprite(int id, float x, float y, [int size])`| |
 |`void sprite(int id, float x, float y, float degr, [int size])`| |
-|`void sprite(int id, float x, float y, boolean clockwise, [int size])`| |
 |`void sprite(int id, float x, float y, boolean flipX, boolean flipY, [int size])`| |
 |`void spriteSc(int id, float x, float y, float scale)` | |
 |`void spriteSc(int id, float x, float y, float scaleX, float scaleY)`| |
