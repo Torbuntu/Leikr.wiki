@@ -168,8 +168,8 @@ pan - panning in the range -1 (full left) to 1 (full right). 0 is center positio
 |`float cosDeg(float deg)`| returns float based on degress.|
 |`float sin(float radians)`| returns sin based on radians.|
 |`float sinDeg(float deg)`| returns sin based on degrees.|
-|`float ceil(float value)`| returns ceiling given float value.|
-|`float floor(float value)`| returns floor given float value.|
+|`int ceil(float value)`| returns ceiling given float value.|
+|`int floor(float value)`| returns floor given float value.|
 |`int randInt(int range)`| returns a random integer based on given integer range.|
 |`int randInt(int start, int end)`| returns a random integer based on a start and end integer range.|
 |`float randFloat(float range)`| returns a random float based on a float range.|
