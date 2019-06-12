@@ -26,7 +26,7 @@ Currently this screen displays a success message and the path to the newly gener
 ![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/menu_populated.png?raw=true)
 
 We now have a program! (hurray!) but if you run it, you'll only get a blank screen. Have no fear, this is because we haven't built anything yet! Just the scaffolding of a program. 
-Navigating to `Programs/NewProgram/` we will see the newly crated directory structure with some starter files to get going. Lets just skip to the `Code` directory and open up `main.groovy` in the editor of your choice.
+Navigating to `Programs/NewProgram/` we will see the newly crated directory structure with some starter files to get going. Lets just skip to the `Code` directory and find the file ending in `.groovy`. It is best to name this the same as the project you're working in, as well as the name of the class. So we will call it `NewProgram.groovy` and open it in the editor of your choice.
 It should look like this:
 
 ![](https://github.com/Torbuntu/Leikr/blob/master/GuideAssets/main_groovy.png?raw=true)
