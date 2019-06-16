@@ -124,6 +124,7 @@ This will draw "hello" in the middle of the screen with white text.
 |`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size)` | |
 |`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size, boolean loop)` | |
 |`void spriteAnim(Animation sprite, float x, float y)` | |
+|`void spriteAnim(Animation sprite, float x, float y, boolean flipH, boolean flipV)` | |
 
 ## shape drawing. 
 
