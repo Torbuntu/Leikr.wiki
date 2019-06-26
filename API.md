@@ -1,9 +1,15 @@
 # Leikr Engine API
 
 #### Note: 
+|Engine Objects||
+|----|----|
+|`screen`| This object contains all the screen drawing API methods for drawing shapes, maps, sprites, and images. The use case is typically for passing it into non-main class methods. see A |
+|`keyboard`| This object can be passed to non main classes to get the keyboard input methods.|
+|`mouse`| This object can be passed to non main classes to get the mouse input methods.|
+|`controllerA`, `controllerB`|Controller objects for getting controller input in non main classes.|
 
-`screen` This object contains all the screen drawing API methods for drawing shapes, maps, sprites, and images. The use case is typically for passing it into non-main class methods. 
-For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.groovy` has a `triangle(x1, y1, x2, y2, x3, y3)` method, you can pass `screen` in to use the `screen.line()` method to implement the three lines without having to do it on the main render method. So it would then look like `Shape.triangle(screen, x1, y1, x2, y2, x3, y3)` inside the `render()` method on `main.groovy`
+A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.groovy` has a `triangle(x1, y1, x2, y2, x3, y3)` method, you can pass `screen` in to use the `screen.line()` method to implement the three lines without having to do it on the main render method. So it would then look like `Shape.triangle(screen, x1, y1, x2, y2, x3, y3)` inside the `render()` method on `main.groovy`
+
 
 ## custom prop functions
 `int getUsedSprites() ` returns the current amount of sprites being drawn to the screen. 
@@ -205,7 +211,14 @@ if ( button(BTN.UP)) { doSomething() }
 |----|----|
 |`boolean button(int button)` |Returns true or false if the given button ID is pressed for a single controller.|
 |`boolean button(int button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
-|`boolean key(String key)`| Returns true or false if the given keyboard key is pressed. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
+|`boolean getButton(int code)` | Returns the state of a button given the controller ID. Not recommended for public games as users can use their own controllers with completely different mappings.| 
+|`boolean key(String key)`| Returns true or false if the given keyboard key is pressed. This polls continuously so is good for player controls. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
+|`boolean keyPress(String key)`| Returns true or false if the given keyboard key is pressed. Checks one time, best used for menus or non-continuous polling. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
+
+|`boolean mouseClick(int button)`| Returns true or false if a given button is pressed. ID's: Left = 0, Right = 1, Middle = 2|
+|`float mouseX()`| Returns the X position of the mouse|
+|`float mouseY()`| Returns the Y position of the mouse|
+
 |`@Override public boolean keyDown(int keyCode)` |Override this method to receive an event if a key is pressed down.|
 |`@Override public boolean keyUp(int keyCode)` |Override this method to receive an event if a key is released.|
 |`@Override public boolean keyTyped(char character)`| Override this method to receive an event of which character is typed on a keyboard.|
@@ -224,3 +237,5 @@ if ( button(BTN.UP)) { doSomething() }
 |----|----|
 |`void clip(float x, float y, float w, float h)`| Clips the view to a given x,y coordinate and a given width and height |
 |`void clip()` | Removes any set clip |
+|`void tint(int color) `| Sets the tint color for all drawing operations.|
+|`void tint()` | Removes any tint|
