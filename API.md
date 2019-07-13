@@ -112,7 +112,7 @@ mapGet and mapSet use integer coordinates based on the id grid of the map, not t
 |`void text(String text, float x, float y, float width, int color)`| Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given color ID.|
 |`void text(String text, float x, float y, float width, float[] color)`| Draws a string of text to the screen given the x and y coordinates and with a set width (adds line breaks at the width) with the given array of rgb values.|
 |`void text(String text, float x, float y, float width, int align, int color)`| Same as above but with a horizontal alignment integer. (see T) |
-|`void text(String text, float x, float y, float width, int align, float[] color)` Same as above but with a float array for colors.|
+|`void text(String text, float x, float y, float width, int align, float[] color)`| Same as above but with a float array for colors.|
 
 ###### T
 ```Java
