@@ -22,8 +22,8 @@ A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shap
 
 |Override methods ||
 |----|----|
-|`void onPause() | called when paused. Can be used to do custom logic when a game or program is paused|
-|`void onResume() | called when resumed. Can be used to do custom logic when a game or program resumes from paused state|
+|`void onPause()` | called when paused. Can be used to do custom logic when a game or program is paused|
+|`void onResume()` | called when resumed. Can be used to do custom logic when a game or program resumes from paused state|
 
 ## Image methods
 
