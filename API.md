@@ -221,11 +221,9 @@ if ( button(BTN.UP)) { doSomething() }
 |`boolean getButton(int code)` | Returns the state of a button given the controller ID. Not recommended for public games as users can use their own controllers with completely different mappings.| 
 |`boolean key(String key)`| Returns true or false if the given keyboard key is pressed. This polls continuously so is good for player controls. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
 |`boolean keyPress(String key)`| Returns true or false if the given keyboard key is pressed. Checks one time, best used for menus or non-continuous polling. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
-
 |`boolean mouseClick(int button)`| Returns true or false if a given button is pressed. ID's: Left = 0, Right = 1, Middle = 2|
 |`float mouseX()`| Returns the X position of the mouse|
 |`float mouseY()`| Returns the Y position of the mouse|
-
 |`@Override public boolean keyDown(int keyCode)` |Override this method to receive an event if a key is pressed down.|
 |`@Override public boolean keyUp(int keyCode)` |Override this method to receive an event if a key is released.|
 |`@Override public boolean keyTyped(char character)`| Override this method to receive an event of which character is typed on a keyboard.|
