@@ -244,3 +244,12 @@ if ( button(BTN.UP)) { doSomething() }
 |`void clip()` | Removes any set clip |
 |`void tint(int color) `| Sets the tint color for all drawing operations.|
 |`void tint()` | Removes any tint|
+|`boolean collides(float x1, float y1, float w1, float h1, float x2, float y2, float w2, float h2)`|A convenience method for AABB collision detection|
+|`boolean collides(float[] a, float[] b)`|Same as above but taking in two arrays of points instead of individual points|
+|`boolean point(float x, float y, float x2, float y2, float w2, float h2)`|Point collision detection. Especially helpful for mouse click detection on buttons or other UI elements|
+|`Object compile(String path)`|Compiles a given file by path+name. Example: `compile("lib/Helper")` will return an instance of class Helper.groovy |
+|`void compile(String path, String out)`|Compiles a directory into an output directory. Example: `compile("lib", "out")` will compile the groovy source files in the `lib` directory into the `out` directory|
+|`Object eval(String code)`|Will evaluate code passed in as a String. Example: `int x = eval("2+5")` will evaluate and set `x` to 7|
+|`Object eval(String code, int opt)`|opt 0 will do the same as above, opt 1 will attempt to compile a given file|
+|`void loadLib(String path)`|Will load a directory of classes into memory. Useful for loading plugins outside of the `Code` directory.|
+|`Object newInstance(String name)`|After using `loadLib` you can use this to instantiate an object from a given class name.|
