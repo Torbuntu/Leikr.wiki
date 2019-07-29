@@ -3,6 +3,7 @@
 
 **[[API]]**
 
+* [[Colors]]
 * [[Input: Controller, Keyboard and Mouse]]
 * [[Sandbox]]
 * **Properties**
