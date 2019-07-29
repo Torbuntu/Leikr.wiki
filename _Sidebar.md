@@ -1,6 +1,9 @@
 # Contents
 **[[Home]]**
-* [[API]]
+
+**[[API]]**
+
+* [[Input: Controller, Keyboard and Mouse]]
 * [[Sandbox]]
 * **Properties**
   * [[program.properties]]
