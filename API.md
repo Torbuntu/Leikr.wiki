@@ -55,7 +55,7 @@ A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shap
 mapGet and mapSet use integer coordinates based on the id grid of the map, not the rendered map. So to check the ID if the tile at the top left of the screen, you check for tile 0,0. If you are using 8x8 tiles for the map, then the tile to the right, 8 pixels over in the view, will be 1,0. 
 
 ## color methods
-#### note: There are a number of predefined color's with int ID's. They are subject to change in later versions.
+#### note: There are a number of predefined color's with int ID's.
 
 | ID | Name|
 |----|----|
