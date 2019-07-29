@@ -191,26 +191,10 @@ pan - panning in the range -1 (full left) to 1 (full right). 0 is center positio
 
 ## input handling
 #### Note: All input to `key(String key)` method must be a String in the Start Case (initial letter capitalized) otherwise true will be returned regardless. 
-#### Button enum for easier reference
-```
-BTN {
-        X,
-        A,
-        B,
-        Y,
-        LEFT_BUMPER,
-        RIGHT_BUMPER,
-        SELECT,
-        START,
-        UP,
-        RIGHT,
-        DOWN,
-        LEFT
-}
-```
-To use the enum, just pass it into any method asking for an `int` for a button ID:
+
+To use the button names, just pass it into any method asking for a String for a button ID:
 ```Java
-if ( button(BTN.UP)) { doSomething() } 
+if ( button("UP")) { doSomething() } 
 ```
 
 
