@@ -39,3 +39,6 @@ if ( button("UP")) { doSomething() }
 |`@Override public boolean touchDragged(int screenX, int screenY, int pointer)`||
 |`@Override public boolean mouseMoved(int screenX, int screenY)`||
 |`@Override public boolean scrolled(int amount)` ||
+|`public boolean buttonDown(Controller controller, int buttonIndex)` ||
+|`public boolean buttonUp(Controller controller, int buttonIndex) `||
+|`public boolean axisMoved(Controller controller, int axisIndex, float value) `||
