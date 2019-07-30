@@ -16,13 +16,27 @@ if ( button("UP")) { doSomething() }
 ```
 
 
+Setting a controller on a non-main program page is not highly recommended, but it is possible! 
+```Java
+import com.badlogic.gdx.controllers.*//top of file
+
+//best inside creat()
+void create(){
+    controllerA.setController(new ControllerAdapter(){
+        @Override public boolean buttonDown(Controller button, int btnId){
+            println ("button $btnId pressed")
+        }
+    })
+}
+```
+
 | Input API | |
 |----|----|
 |`boolean button(int button)` |Returns true or false if the given button ID is pressed for a single controller.|
 |`boolean button(int button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
 |`int btnCode(String button)`|Returns the integer ID of the button passed in as String: `btnCode("A")` |
 |`String btnName(int id)`|Returns the String name of the button given the ID value.|
-|void setController(ControllerAdapter adap)`|For finer control of the gamepads, this can be used to set a global listener to override methods such as buttonDown and buttonUp of the Mini2Dx system. Similar to the overrides for the keyboard below. |
+|`void setController(ControllerAdapter adap)`|For finer control of the gamepads, this can be used to set a global listener to override methods such as buttonDown and buttonUp of the Mini2Dx system. Similar to the overrides for the keyboard below. |
 |`int horizontalAxis()`|Returns the integer ID of the horizontal axis of the d-pad mapping|
 |`int verticalAxis()`| Returns the integer ID of the vertical axis of the d-pad mapping|
 |`boolean getButton(int code)` | Returns the state of a button given the controller ID. Not recommended for public games as users can use their own controllers with completely different mappings.| 
