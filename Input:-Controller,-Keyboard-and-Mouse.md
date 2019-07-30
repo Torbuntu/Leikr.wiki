@@ -20,7 +20,7 @@ Setting a controller on a non-main program page is not highly recommended, but i
 ```Java
 import com.badlogic.gdx.controllers.*//top of file
 
-//best inside creat()
+//best inside create()
 void create(){
     controllerA.setController(new ControllerAdapter(){
         @Override public boolean buttonDown(Controller button, int btnId){
