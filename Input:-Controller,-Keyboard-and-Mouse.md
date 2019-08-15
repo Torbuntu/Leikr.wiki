@@ -16,19 +16,6 @@ if ( button("UP")) { doSomething() }
 ```
 
 
-Setting a controller on a non-main program page is not highly recommended, but it is possible! 
-```Java
-import com.badlogic.gdx.controllers.*//top of file
-
-//best inside create()
-void create(){
-    controllerA.setController(new ControllerAdapter(){
-        @Override public boolean buttonDown(Controller button, int btnId){
-            println ("button $btnId pressed")
-        }
-    })
-}
-```
 
 | Input API | |
 |----|----|
