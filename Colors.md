@@ -5,46 +5,45 @@
 
 | ID | Name|
 |----|----|
-|  0 | BLACK |
-|  1 | BLUE |
-|  2 | BROWN |
-|  3 | CHARTREUSE |
-|  4 | CLEAR |
-|  5 | CORAL |
-|  6 | CYAN |
-|  7 | DARK_GRAY |
-|  8 | FIREBRICK |
-|  9 | FOREST |
-| 10 | GOLD |
-| 11 | GOLDENROD |
-| 12 | GRAY |
-| 13 | GREEN |
-| 14 | LIGHT_GRAY |
+|  0 | CLEAR |
+|  1 | WHITE |
+|  2 | WHITE_M1 |
+|  3 | LIGHT_GRAY |
+|  4 | GRAY |
+|  5 | DARK_GRAY |
+|  6 | BLACK_P1 |
+|  7 | BLACK |
+|  8 | RED |
+|  9 | GREEN |
+| 10 | BLUE |
+| 11 | MAROON |
+| 12 | CORAL |
+| 13 | SALMON |
+| 14 | PINK |
 | 15 | LIME |
-| 16 | MAGENTA |
-| 17 | MAROON |
+| 16 | FOREST |
+| 17 | OLIVE |
 | 18 | NAVY |
-| 19 | OLIVE |
-| 20 | ORANGE |
-| 21 | PINK |
-| 22 | PURPLE |
-| 23 | RED |
-| 24 | ROYAL |
-| 25 | SALMON |
-| 26 | SCARLET |
-| 27 | SKY |
-| 28 | SLATE |
-| 29 | TAN |
-| 30 | TEAL |
+| 19 | ROYAL |
+| 20 | SKY |
+| 21 | CYAN |
+| 22 | TEAL |
+| 23 | YELLOW |
+| 24 | GOLD |
+| 25 | GOLDENROD |
+| 26 | ORANGE |
+| 27 | BROWN |
+| 28 | TAN |
+| 29 | FIREBRICK |
+| 30 | PURPLE |
 | 31 | VIOLET |
-| 32 | WHITE |
-| 33 | YELLOW |
-|34+ | BLACK |
+| 32 | MAGENTA |
+| 33+ | BLACK |
+
 
 | Color API | |
 |----|----|
 |`void drawColor(int color)`| sets the color for the shape drawing methods with the given ID.|
-|`void drawColor(float r, float gr, float b)`| sets the color for the shape drawing methods with the given rgb float values.|
+|`void drawColor(String rgb)`| sets the color for the shape drawing methods with the given rgb in String values: "255,255,255" |
 |`void bgColor(int color)`| Sets the background color of the screen given the color ID.|
-|`void bgColor(float r, float gr, float b)`| Sets the background color of the screen given the rgb color values.|
-|`void bgColor(float[] color)`| Sets the background color of the screen given an array of rgb values.|
+|`void bgColor(String rgb)`| Sets the background color of the screen given the rgb color values: "255,255,255" |
