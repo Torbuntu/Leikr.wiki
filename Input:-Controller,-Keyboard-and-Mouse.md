@@ -25,11 +25,10 @@ import org.mini2Dx.core.input.*
 
 | Input API | |
 |----|----|
-|`boolean button(int button)` |Returns true or false if the given button ID is pressed for a single controller.|
-|`boolean button(int button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
+|`boolean button(String button)` |Returns true or false if the given button name is pressed for a single controller.|
+|`boolean button(String button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
 |`int btnCode(String button)`|Returns the integer ID of the button passed in as String: `btnCode("A")` |
 |`String btnName(int id)`|Returns the String name of the button given the ID value.|
-|`void setController(ControllerAdapter adap)`|For finer control of the gamepads, this can be used to set a global listener to override methods such as buttonDown and buttonUp of the Mini2Dx system. Similar to the overrides for the keyboard below. |
 |`int horizontalAxis()`|Returns the integer ID of the horizontal axis of the d-pad mapping|
 |`int verticalAxis()`| Returns the integer ID of the vertical axis of the d-pad mapping|
 |`boolean getButton(int code)` | Returns the state of a button given the controller ID. Not recommended for public games as users can use their own controllers with completely different mappings.| 
