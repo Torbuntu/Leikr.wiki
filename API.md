@@ -55,54 +55,7 @@ A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shap
 mapGet and mapSet use integer coordinates based on the id grid of the map, not the rendered map. So to check the ID if the tile at the top left of the screen, you check for tile 0,0. If you are using 8x8 tiles for the map, then the tile to the right, 8 pixels over in the view, will be 1,0. 
 
 ## color methods
-#### note: There are a number of predefined color's with int ID's.
-
-| ID | Name|
-|----|----|
-|  0 | BLACK |
-|  1 | BLUE |
-|  2 | BROWN |
-|  3 | CHARTREUSE |
-|  4 | CLEAR |
-|  5 | CORAL |
-|  6 | CYAN |
-|  7 | DARK_GRAY |
-|  8 | FIREBRICK |
-|  9 | FOREST |
-| 10 | GOLD |
-| 11 | GOLDENROD |
-| 12 | GRAY |
-| 13 | GREEN |
-| 14 | LIGHT_GRAY |
-| 15 | LIME |
-| 16 | MAGENTA |
-| 17 | MAROON |
-| 18 | NAVY |
-| 19 | OLIVE |
-| 20 | ORANGE |
-| 21 | PINK |
-| 22 | PURPLE |
-| 23 | RED |
-| 24 | ROYAL |
-| 25 | SALMON |
-| 26 | SCARLET |
-| 27 | SKY |
-| 28 | SLATE |
-| 29 | TAN |
-| 30 | TEAL |
-| 31 | VIOLET |
-| 32 | WHITE |
-| 33 | YELLOW |
-|34+ | BLACK |
-
-| Color API | |
-|----|----|
-|`void drawColor(int color)`| sets the color for the shape drawing methods with the given ID.|
-|`void drawColor(float r, float gr, float b)`| sets the color for the shape drawing methods with the given rgb float values.|
-|`void bgColor(int color)`| Sets the background color of the screen given the color ID.|
-|`void bgColor(float r, float gr, float b)`| Sets the background color of the screen given the rgb color values.|
-|`void bgColor(float[] color)`| Sets the background color of the screen given an array of rgb values.|
-
+See: [[Colors]]
 ## text methods
 
 | Text API | |
@@ -146,13 +99,12 @@ This will draw "hello" in the middle of the screen with white text.
 | Shape Drawing API | |
 |----|----|
 |`void pixel(int colorID, int x, int y)`| |
-|`void rect(int x, int y, int w, int h)`| |
-|`void rect(int x, int y, int w, int h, boolean fill)`| |
-|`void circle(int x, int y, int r)`| |
-|`void circle(int x, int y, int r, boolean fill)`| |
-|`void triangle(int x, int y, int x2, int y2, int x3, int y3)` | |
+|`void rect(int x, int y, int w, int h, [boolean fill])`| |
+|`void circle(int x, int y, int r, [boolean fill])`| |
+|`void triangle(int x, int y, int x2, int y2, int x3, int y3, [boolean fill])` | |
 |`void line(int x1, int y1, int x2, int y2)`| |
-
+|`void clip(float x, float y, float w, float h)`| Clips the view to a given x,y coordinate and a given width and height |
+|`void clip()` | Removes any set clip |
 ## Audio handling
 #### note: all audio `name` parameters auto-assume a `.wav` ending.
 
@@ -224,8 +176,6 @@ if ( button("UP")) { doSomething() }
 
 | Experimental API | |
 |----|----|
-|`void clip(float x, float y, float w, float h)`| Clips the view to a given x,y coordinate and a given width and height |
-|`void clip()` | Removes any set clip |
 |`void tint(int color) `| Sets the tint color for all drawing operations.|
 |`void tint()` | Removes any tint|
 |`boolean collides(float x1, float y1, float w1, float h1, float x2, float y2, float w2, float h2)`|A convenience method for AABB collision detection|
