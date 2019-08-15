@@ -16,6 +16,12 @@ if ( button("UP")) { doSomething() }
 ```
 
 
+#### Note: If you use an @Override method for controllers, you must add an import to the top of your main file
+
+```Java
+import org.mini2Dx.core.input.*
+```
+
 
 | Input API | |
 |----|----|
@@ -40,6 +46,8 @@ if ( button("UP")) { doSomething() }
 |`@Override public boolean touchDragged(int screenX, int screenY, int pointer)`||
 |`@Override public boolean mouseMoved(int screenX, int screenY)`||
 |`@Override public boolean scrolled(int amount)` ||
-|`public boolean buttonDown(Controller controller, int buttonIndex)` ||
-|`public boolean buttonUp(Controller controller, int buttonIndex) `||
-|`public boolean axisMoved(Controller controller, int axisIndex, float value) `||
+|`@Override public void onConnect(GamePad controller)`||
+|`@Override public void onButtonDown(GamePad controller, int buttonIndex)` ||
+|`@Override public void onButtonUp(GamePad controller, int buttonIndex) `||
+|`@Override public void onAxisChanged(GamePad controller, int axisIndex, float value) `||
+|`public void onAccelerometerChanged(GamePad gamePad, int accelerometerCode, Vector3 value)`||
