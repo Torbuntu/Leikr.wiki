@@ -18,7 +18,9 @@ A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shap
    
 ## Helper methods
 
-`void FPS(int position)` prints performance information on the screen. Must be run inside the `render` method.
+`void FPS()` prints fps to the terminal.
+
+`void HOST_INFO()` prints Total, Free and Used memory along with Average Update Duration to the terminal.
 
 |Override methods ||
 |----|----|
