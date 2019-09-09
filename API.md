@@ -10,7 +10,7 @@
 |`mouse`| This object can be passed to non main classes to get the mouse input methods.|
 |`controllerA`, `controllerB`|Controller objects for getting controller input in non main classes.|
 
-A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.groovy` has a `triangle(x1, y1, x2, y2, x3, y3)` method, you can pass `screen` in to use the `screen.line()` method to implement the three lines without having to do it on the main render method. So it would then look like `Shape.triangle(screen, x1, y1, x2, y2, x3, y3)` inside the `render()` method on `main.groovy`
+A: For example, if you have a `main.groovy` and a `shape.groovy`, and your `shape.groovy` has a `line(x1, y1, x2, y2)` method, you can pass `screen` in to use the `screen.line()` method to implement the three lines without having to do it on the main render method. So it would then look like `Shape.line(screen, x1, y1, x2, y2)` inside the `render()` method on `main.groovy`
 
 
 ## custom prop functions
