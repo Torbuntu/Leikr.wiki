@@ -2,6 +2,70 @@
 
 ## Leikr is still in development so API is subject to change. Non final api is as follows.
 
+## Full API list:
+
+FPS
+HOST_INFO
+getFrame
+pause
+loadSpriteSheet
+loadImages
+image
+loadMap
+map
+mapSet
+mapGet
+mapRemove
+getMapHeight
+getMapWidth
+drawColor
+getDrawColor
+bgColor
+clip
+text
+sprite
+spriteSc
+makeAnimSprite
+spriteAnim
+pixel
+rect
+line
+sfx
+stopSfx
+music
+stopAllMusic
+stopMusic
+pauseAudio
+cos
+cosDeg
+sin
+sinDeg
+ceil
+floor
+randInt
+randFloat
+button
+key
+keyUp
+keyPress
+mouseClick
+mouseX
+mouseY
+loadProgram
+setFont
+----
+tint
+collides
+compile
+eval
+loadLib
+newInstance
+
+
+
+
+
+
 #### Note: 
 |Engine Objects||
 |----|----|
