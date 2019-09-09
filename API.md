@@ -89,8 +89,7 @@ This will draw "hello" in the middle of the screen with white text.
 |`void spriteSc(int id, float x, float y, float scaleX, float scaleY, boolean flipX, boolean flipY)`| |
 |`Animation makeAnimSprite(int[] spriteIDs, float[] lengths)` | |
 |`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, boolean loop)` | |
-|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size)` | |
-|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, int size, boolean loop)` | |
+|`Animation makeAnimSprite(int[] spriteIDs, float[] lengths, [int size], [boolean loop])` | |
 |`void spriteAnim(Animation sprite, float x, float y)` | |
 |`void spriteAnim(Animation sprite, float x, float y, boolean flipH, boolean flipV)` | |
 
@@ -102,8 +101,6 @@ This will draw "hello" in the middle of the screen with white text.
 |----|----|
 |`void pixel(int colorID, int x, int y)`| |
 |`void rect(int x, int y, int w, int h, [boolean fill])`| |
-|`void circle(int x, int y, int r, [boolean fill])`| |
-|`void triangle(int x, int y, int x2, int y2, int x3, int y3, [boolean fill])` | |
 |`void line(int x1, int y1, int x2, int y2)`| |
 |`void clip(float x, float y, float w, float h)`| Clips the view to a given x,y coordinate and a given width and height |
 |`void clip()` | Removes any set clip |
@@ -154,8 +151,8 @@ if ( button("UP")) { doSomething() }
 
 | Input API | |
 |----|----|
-|`boolean button(int button)` |Returns true or false if the given button ID is pressed for a single controller.|
-|`boolean button(int button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
+|`boolean button(String name)` |Returns true or false if the given button name is pressed for a single controller.|
+|`boolean button(String button, int player)`| Returns true or false if the given button ID is pressed for the given player (0 or 1).|
 |`boolean getButton(int code)` | Returns the state of a button given the controller ID. Not recommended for public games as users can use their own controllers with completely different mappings.| 
 |`boolean key(String key)`| Returns true or false if the given keyboard key is pressed. This polls continuously so is good for player controls. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
 |`boolean keyPress(String key)`| Returns true or false if the given keyboard key is pressed. Checks one time, best used for menus or non-continuous polling. Examples: `X, Z, Enter, Space, Left, Right, Up, Down`  |
