@@ -2,9 +2,8 @@
 
 ## Leikr is still in development so API is subject to change. Non final api is as follows.
 
-## Full API list:
-
-
+## Full API list
+```
 FPS
 HOST_INFO
 getFrame
@@ -61,7 +60,7 @@ compile
 eval
 loadLib
 newInstance
-
+```
 
 
 
