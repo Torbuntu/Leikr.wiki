@@ -43,7 +43,9 @@
 
 | Color API | |
 |----|----|
-|`void drawColor(int color)`| sets the color for the shape drawing methods with the given ID.|
-|`void drawColor(String rgb)`| sets the color for the shape drawing methods with the given rgb in String values: "255,255,255" |
+|`void setColor(int color)`| sets the color for the shape drawing methods with the given ID.|
+|`void setColor(String rgb)`| sets the color for the shape drawing methods with the given rgb in String values: "255,255,255" |
+|`void setColor(String rgba, boolean useAlpha)`|Same as above except with flag to use alpha value as well.|
+|`getDrawColor(int color)`|returns the Color object of given int color ID|
 |`void bgColor(int color)`| Sets the background color of the screen given the color ID.|
 |`void bgColor(String rgb)`| Sets the background color of the screen given the rgb color values: "255,255,255" |
