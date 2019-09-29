@@ -1,5 +1,5 @@
 # Leikr Colors
-
+## Version: 0.0.12
 ## color methods
 #### note: There are a number of predefined color's with int ID's.
 
