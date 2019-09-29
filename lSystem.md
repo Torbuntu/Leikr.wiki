@@ -11,7 +11,7 @@ The Leikr System object `lSystem` contains an advanced system API as well as Mat
 |`float sin(radians)`||
 |`float sinDeg(deg)`||
 |`float ceil(val)`||
-|`float floor(val)``||
+|`float floor(val)`||
 |`int randInt(range)`||
 |`int randInt(start, end)`||
 |`float randFloat(range)`||
