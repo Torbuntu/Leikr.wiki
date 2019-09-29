@@ -3,6 +3,7 @@
 
 **[[API]]**
 
+* [[Helper]]
 * [[Overrides]]
 * [[lSystem]]
 * [[Graphics]]
