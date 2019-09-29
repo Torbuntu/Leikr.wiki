@@ -10,10 +10,11 @@ FPS
 HOST_INFO
 pause
 
----- General API ----
-loadSpriteSheet
+---- Image API ----
 loadImages
 drawTexture
+
+---- Map API ----
 loadMap
 drawMap
 getMapTileId
@@ -21,9 +22,13 @@ setMapTile
 removeMapTile
 getMapHeight
 getMapWidth
+
+---- Color API ----
 setColor
 getDrawColor
 bgColor
+
+---- Graphics API ----
 setClip
 removeclip
 drawString
@@ -33,12 +38,16 @@ drawPixel
 drawRect
 fillRect
 drawLineSegment
+
+---- Sound API ----
 playSound
 stopSound
 playMusic
 stopAllMusic
 stopMusic
 pauseAudio
+
+---- System API ----
 cos
 cosDeg
 sin
@@ -48,6 +57,11 @@ floor
 randInt
 randFloat
 round
+loadProgram
+setFont
+loadSpriteSheet
+
+---- Input API ----
 button
 key
 keyUp
@@ -55,8 +69,6 @@ keyPress
 mouseClick
 mouseX
 mouseY
-loadProgram
-setFont
 
 ---- Override ----
 create
