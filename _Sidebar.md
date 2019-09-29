@@ -4,6 +4,7 @@
 **[[API]]**
 
 * [[lSystem]]
+* [[Graphics]]
 * [[Colors]]
 * [[Input: Controller, Keyboard and Mouse]]
 * [[Sandbox]]
