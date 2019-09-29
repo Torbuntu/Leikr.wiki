@@ -25,6 +25,7 @@ The Leikr System object `lSystem` contains an advanced system API as well as Mat
 
 
 |Experimental||
+|----|----|
 |`void loadSpriteSheet(sheetName)`||
 |`boolean colllides(x1, y1, w1, h1, x2, y2, w2, h2`||
 |`boolean point(x, y, x2, y2, w, h)`||
