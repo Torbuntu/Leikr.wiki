@@ -34,6 +34,9 @@ import org.mini2Dx.core.input.*
 |`boolean mouseClick()`| Returns boolean if mouse button pressed |
 |`float mouseX()`| Returns the X position of the mouse|
 |`float mouseY()`| Returns the Y position of the mouse|
+
+|Input Overrides ||
+|----|----|
 |`@Override public boolean keyDown(int keyCode)` |Override this method to receive an event if a key is pressed down.|
 |`@Override public boolean keyUp(int keyCode)` |Override this method to receive an event if a key is released.|
 |`@Override public boolean keyTyped(char character)`| Override this method to receive an event of which character is typed on a keyboard.|
