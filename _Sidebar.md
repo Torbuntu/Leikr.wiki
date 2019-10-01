@@ -14,3 +14,5 @@
 * **Properties**
   * [[program.properties]]
   * [[system.properties]]
+* **Tutorials**
+  * [[Simple Platform Tutorial]]
