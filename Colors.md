@@ -1,5 +1,5 @@
 # Leikr Colors
-## Version: 0.0.12
+## Version: 0.0.13
 ## color methods
 #### note: There are a number of predefined color's with int ID's.
 
@@ -46,6 +46,7 @@
 |`void setColor(int color)`| sets the color for the shape drawing methods with the given ID.|
 |`void setColor(String rgb)`| sets the color for the shape drawing methods with the given rgb in String values: "255,255,255" |
 |`void setColor(String rgba, boolean useAlpha)`|Same as above except with flag to use alpha value as well.|
+|`void setColor(int r, int g, int b)`|Sets color for the int rgb values.|
 |`getDrawColor(int color)`|returns the Color object of given int color ID|
 |`void bgColor(int color)`| Sets the background color of the screen given the color ID.|
 |`void bgColor(String rgb)`| Sets the background color of the screen given the rgb color values: "255,255,255" |
