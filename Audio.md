@@ -1,8 +1,8 @@
 # Leikr Sound API
 
-## Version 0.0.12
+## Version 0.0.13
 
-The `Audio` object contains the API for Leikr audio methods.
+The `lAudio` object contains the API for Leikr audio methods.
 
 The Leikr Audio engine is pretty limited and works mostly with 16 bit wav files. 
 
