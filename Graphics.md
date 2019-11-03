@@ -1,6 +1,6 @@
 # Graphics: Raw Drawing, Images, Sprites, Text and Maps
 
-## Version 0.0.12
+## Version 0.0.13
 #### For Colors API which is also part of the `Screen` object, see [[Colors]]
 
 The Leikr `lScreen` Object contains the API for graphics.
