@@ -3,7 +3,7 @@
 ## Version 0.0.12
 #### For Colors API which is also part of the `Screen` object, see [[Colors]]
 
-The Leikr `Screen` Object contains the API for graphics.
+The Leikr `lScreen` Object contains the API for graphics.
 
 #### params in [] are optional
 
