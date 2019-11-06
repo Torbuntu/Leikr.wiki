@@ -105,10 +105,10 @@ newInstance
 #### Note: 
 |Engine Objects||
 |----|----|
-|`Screen`| This object contains all the screen drawing API methods for drawing shapes, maps, sprites, and images. The use case is typically for passing it into non-main class methods. see A |
-|`Keyboard`| This object can be passed to non main classes to get the keyboard input methods.|
-|`Mouse`| This object can be passed to non main classes to get the mouse input methods.|
-|`ControllerA`, `ControllerB`|Controller objects for getting controller input in non main classes.|
+|`lScreen`| This object contains all the screen drawing API methods for drawing shapes, maps, sprites, and images. The use case is typically for passing it into non-main class methods. see A |
+|`lKeyboard`| This object can be passed to non main classes to get the keyboard input methods.|
+|`lMouse`| This object can be passed to non main classes to get the mouse input methods.|
+|`lControllerA`, `lControllerB`|Controller objects for getting controller input in non main classes.|
 |`lSystem`| lSystem contains system level API methods|
 
 
