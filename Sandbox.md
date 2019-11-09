@@ -1,4 +1,4 @@
-The sandbox is applied automatically when Leikr is ran by one of the scripts in the release zip, or if you run `java -jar Leikr-x.x.x.jar`
+The sandbox is applied automatically when Leikr is ran by one of the scripts in the release zip, or if you run `java -jar Leikr.jar`
 
 If you'd like to purposely run without a sandbox, you can add the parameter `insecure` to either the scripts or when you run from a terminal. 
 
