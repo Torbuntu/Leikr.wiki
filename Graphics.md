@@ -1,6 +1,6 @@
 # Graphics: Raw Drawing, Images, Sprites, Text and Maps
 
-## Version 0.0.13
+## Version 0.0.14
 
 The Leikr display resolution is limited to 240x160. While the system provides 34 indexed palette colors, there is no actual restriction on colors that Leikr can display either via loaded images or by supplying an RGB value to a drawing method.
 
@@ -13,9 +13,9 @@ The Leikr `lScreen` Object contains the API for graphics.
 |Raw Drawing||
 |----|----|
 |`void drawPixel(color, x, y)`||
-|`void drawRect(x, y, w, h)`||
-|`void fillRect(x, y, w, h)`||
-|`void drawLineSegment(x1, y1, x2, y2)`||
+|`void drawRect(color, x, y, w, h)`||
+|`void fillRect(color, x, y, w, h)`||
+|`void drawLineSegment(color, x1, y1, x2, y2)`||
 
 |Images||
 |----|----|
@@ -35,12 +35,12 @@ The Leikr `lScreen` Object contains the API for graphics.
 
 |Text||
 |----|----|
-|`void drawString( text,  x,  y, int color)`||
-|`void drawString( text,  x,  y, String color)`||
-|`void drawString( text,  x,  y,  width, int color)`||
-|`void drawString( text,  x,  y,  width, String color)`||
-|`void drawString( text,  x,  y,  width, int align, int color)`||
-|`void drawString( text,  x,  y,  width, int align, String color)`||
+|`void drawString(int color, text,  x,  y)`||
+|`void drawString(String color, text,  x,  y)`||
+|`void drawString(int color, text,  x,  y,  width)`||
+|`void drawString(String color, text,  x,  y,  width)`||
+|`void drawString(int color, text,  x,  y,  width, int align)`||
+|`void drawString(String color, text,  x,  y,  width, int align)`||
 
 |Maps | |
 |----|----|
