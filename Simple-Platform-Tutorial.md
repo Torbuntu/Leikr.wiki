@@ -1,6 +1,6 @@
 # Simple Platform Tutorial
 
-## Leikr Version 0.0.12
+## Leikr Version 0.0.14
 
 #### Prerequisites 
 
@@ -130,7 +130,7 @@ For the falling portion, since the Leikr screen is 0 at the top, we need to add 
 #### Jump
 Like the falling method, jumping is simply applying a negative value to the players `y` velocity.
 ```Groovy
-if(keyPress("Up")) p.vy = -2.5
+if(keyPress("Up")) p.vy = -3.5
 ```
 Here we use the `keyPress(name)` command so that the player has to press "Up" to jump multiple times, instead of `key(name)` and flying off the screen! (Which is fun!)
 
@@ -151,11 +151,10 @@ p.y += p.vy
 ```
 The `+=` is the same as writing `p.x = p.x + p.vx` but much shorter and easier to manage.
 
-To draw our character, we want to set the drawing color (I chose a sort of blue, which is Leikr color ID 10). Then, since all I want as a character is a simple box, I use the `fillRect(x,y,w,h) command passing in the player character's corresponding values from our map.
+To draw our character, we want to set the drawing color (I chose a sort of blue, which is Leikr color ID 10). Then, since all I want as a character is a simple box, I use the `fillRect(c,x,y,w,h) command passing in the player character's corresponding values from our map.
 
 ```Groovy
-setColor(10)
-fillRect(p.x, p.y, p.w, p.h)
+fillRect(10, p.x, p.y, p.w, p.h)
 ```
 
 #### Fin
@@ -166,7 +165,7 @@ This simple tutorial can be expanded in a lot of fun ways to make some pretty in
 ## Final full code
 ```Groovy
 class SimplePlat extends leikr.Engine {
-	def p = [x: 120, y: 60, vx: 0, vy: 0, w: 8, h: 8]
+	def p = [x: 120, y: 100, vx: 0, vy: 0, w: 8, h: 8]
 	void create(){loadMap("map")}    
     
 	def solid(x,y){
@@ -188,17 +187,16 @@ class SimplePlat extends leikr.Engine {
 		if(solid(p.x,p.y+8+p.vy) || solid(p.x+7,p.y+8+p.vy)) p.vy = 0	
 		else p.vy=p.vy+0.2		
 
-		if(keyPress("Up")) p.vy = -2.5
+		if(keyPress("Up")) p.vy = -3.5
 
 		if(p.vy<0 && (solid(p.x+p.vx,p.y+p.vy) || solid(p.x+7+p.vx,p.y+p.vy))){
 			p.vy = 0
 		}
-		
+
 		p.x += p.vx
 		p.y += p.vy		
 
-		setColor(10)
-		fillRect(p.x, p.y, p.w, p.h)	
-    }
+		fillRect(10, p.x, p.y, p.w, p.h)	
+        }
 }
 ```
