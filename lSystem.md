@@ -1,15 +1,15 @@
 # Leikr System API
 
-## Version 0.0.12
+## Version 0.0.15
 
-The Leikr System object `lSystem` contains an advanced system API as well as Maths methods.
+The Leikr System object `lSystem` contains an advanced system API as well as methods for maths operations.
 
 |Maths Utils | |
 |----|----|
 |`float cos(radians)`||
-|`float cosDeg(deg)`||
+|`float cosDeg(degrees)`||
 |`float sin(radians)`||
-|`float sinDeg(deg)`||
+|`float sinDeg(degrees)`||
 |`float ceil(val)`||
 |`float floor(val)`||
 |`int randInt(range)`||
@@ -20,14 +20,15 @@ The Leikr System object `lSystem` contains an advanced system API as well as Mat
 
 |System||
 |----|----|
-|`void loadProgram(name)`||
-|`void setFont(path, spacing, width, height)`||
+|`void loadProgram(String name)`|Loads a program by the given name|
+|`void setFont(String path, int spacing, int width, int height)`| Sets the Leikr font to a custom font.|
 
 
 |Experimental||
 |----|----|
 |`void loadSpriteSheet(sheetName)`||
-|`boolean colllides(x1, y1, w1, h1, x2, y2, w2, h2`||
+|`boolean collides(x1, y1, w1, h1, x2, y2, w2, h2`||
+|`boolean collides(a[], b[])`||
 |`boolean point(x, y, x2, y2, w, h)`||
 |`Object compile(path)`||
 |`void compile(path, output)`||
