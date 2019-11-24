@@ -16,4 +16,5 @@
   * [[system.properties]]
 * **Tutorials**
   * [[Simple Platformer]]
+  * [[Snake Clone]]
 * [[Experimental]]
