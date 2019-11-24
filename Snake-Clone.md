@@ -164,8 +164,8 @@ class Snake extends leikr.Engine {
     void update(float delta){
         time++
         
-        def head = snake[(snake.size()-1)]
-        def neck = snake[(snake.size()-2)]
+        def head = snake.getAt(-1)
+        def neck = snake.getAt(-2)
         if(time%10 == 0){
             snake.add([x: head.x+dir.x, y: head.y+dir.y])
         	
