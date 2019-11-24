@@ -24,6 +24,3 @@ In each program in the `Programs/` directory there should be a file called `prog
 `players` a numerical value of how many players can use the program.
 
 `about` this is a longer section explaining what it is the program does, or is.
-
-## Experimental 
-`use_script` (**Experimental**) boolean value for telling the engine to run from the GroovyScriptEngine instead of parsing the classes with the GroovyClassLoader. If the speed and stability is on par or better this will replace the class loader. [The code base is much cleaner for this method](https://github.com/Torbuntu/Leikr/blob/master/core/src/main/java/leikr/loaders/EngineLoader.java) compare the `getSourceEngine()` with `getScriptedEngine()`
