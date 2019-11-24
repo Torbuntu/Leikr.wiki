@@ -72,13 +72,11 @@ First we need to increment our `time` variable and collect the `head` and `neck`
 ```Groovy
 void update(float delta){
     time++
-    def head = snake[(snake.size()-1)]
-    def neck = snake[(snake.size()-2)]
+    def head = snake.getAt(-1)
+    def neck = snake.getAt(-2)
 }
 ```
-So now we have our `head` which is the very last index of the snake's body (the size gives the total number of elements, but we are indexing by 0 so need to subtract 1 to avoid errors indexing an element that doesn't exist)
-
-`neck` is a the element right before the head, obviously.
+So now we have our `head` which is the very last index of the snake's body and `neck` is a the element right before the head, obviously. We can use the [Groovy collections](http://groovy-lang.org/groovy-dev-kit.html#_working_with_collections) method `getAt(-1)` to get the last element in the list (using negative index. Awesome) 
 
 Before we finish with the core update logic, we will be defining a few methods.
 ```Groovy
