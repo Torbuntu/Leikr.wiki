@@ -23,8 +23,8 @@ The Leikr `lScreen` Object contains the API for graphics.
 |----|----|
 |`void loadImages()`||
 |`void drawTexture(name, x, y)`||
-|`void drawTexture(name, x, y, w, y)`||
-|`void drawTexture(name, x, y, w, y, flipv)`||
+|`void drawTexture(name, x, y, w, h)`||
+|`void drawTexture(name, x, y, w, h, flipv)`||
 
 |Sprites||
 |----|----|
