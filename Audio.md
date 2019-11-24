@@ -1,6 +1,6 @@
 # Leikr Sound API
 
-## Version 0.0.13
+## Version 0.0.15
 
 The `lAudio` object contains the API for Leikr audio methods.
 
