@@ -1,5 +1,5 @@
 # Leikr supports Keyboard, Mouse and USB Gamepad Controllers
-## Version: 0.0.13
+## Version: 0.0.15
 
 |Input System Objects||
 |----|----|
