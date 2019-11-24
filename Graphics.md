@@ -1,6 +1,6 @@
 # Graphics: Raw Drawing, Images, Sprites, Text and Maps
 
-## Version 0.0.14
+## Version 0.0.15
 
 The Leikr display resolution is limited to 240x160. While the system provides 34 indexed palette colors, there is no actual restriction on colors that Leikr can display either via loaded images or by supplying an RGB String value to a drawing method.
 
