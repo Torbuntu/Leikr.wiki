@@ -24,11 +24,10 @@ getMapHeight
 getMapWidth
 
 ---- Color API ----
-setColor
-getDrawColor
 bgColor
 
 ---- Graphics API ----
+tint
 setClip
 removeclip
 drawString
@@ -37,7 +36,10 @@ spriteSc
 drawPixel
 drawRect
 fillRect
+drawCircle
+fillCircle
 drawLineSegment
+getPixel
 
 ---- Sound API ----
 playSound
@@ -88,7 +90,6 @@ mouseMoved
 scrolled
 
 ---- Experimental ----
-tint
 collides
 point
 compile
