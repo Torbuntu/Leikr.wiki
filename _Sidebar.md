@@ -5,11 +5,11 @@
 
 * [[Helper]]
 * [[Overrides]]
-* [[lSystem]]
+* [[System]]
 * [[Graphics]]
 * [[Colors]]
 * [[Audio]]
-* [[Input: Controller, Keyboard and Mouse]]
+* [[Input]]
 * [[Sandbox]]
 * **Properties**
   * [[program.properties]]
