@@ -17,4 +17,5 @@
 * **Tutorials**
   * [[Simple Platformer]]
   * [[Snake Clone]]
+  * [[Simple Collision Detection]]
 * [[Experimental]]
