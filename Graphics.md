@@ -29,11 +29,15 @@ The Leikr `lScreen` Object contains the API for graphics.
 |Sprites||
 |----|----|
 |`void sprite(id, x, y, [size])`||
-|`void sprite(id, rotation, x, y, [size])`||
+|`void sprite(id, x, y, rotation, [size])`||
 |`void sprite(id, x, y, flipX, flipY, [size])`||
+|`void sprite(id, x, y, flipX, flipY, rotation, [size])`||
+|`void sprite(ids[], x, y, w, h, [size])`||
+|`void sprite(ids[], x, y, w, h, flipX, flipY, [size])`||
 |`void spriteSc(id, x, y, scale)`||
 |`void spriteSc(id, x, y, scaleX, scaleY`||
 |`void spriteSc(id, x, y, scaleX, scaleY, flipX, flipY`||
+
 
 |Text||
 |----|----|
