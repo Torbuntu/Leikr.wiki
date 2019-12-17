@@ -4,7 +4,7 @@
 
 #### Controls:
 
-`F2` - Opens the recorder
+`F2` - Open/Close the recorder
 
 `F3` - Starts/Stops recording
 
