@@ -109,7 +109,7 @@ if(time%10 == 0){
     if(!gotFood(head)) snake.remove(0)
     else {
       	score++
-       	playSound("eat")
+       	playSound("eat.wav")
     	setFood()
     }
 }
