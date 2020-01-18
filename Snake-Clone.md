@@ -172,7 +172,7 @@ class Snake extends leikr.Engine {
             if(!gotFood(head)) snake.remove(0)
             else {
                 score++
-                playSound("eat")
+                playSound("eat.wav")
                 setFood()
             }
         }
