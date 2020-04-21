@@ -1,6 +1,6 @@
 # Simple Platform Tutorial
 
-## Leikr Version 0.0.15
+## Leikr Version 0.0.17
 
 #### Prerequisites 
 
@@ -169,7 +169,7 @@ class SimplePlat extends leikr.Engine {
 	void create(){loadMap("map")}    
     
 	def solid(x,y){
-		getMapTileId(floor(x/8), floor(y/8)) == 1
+		getMapTile(floor(x/8), floor(y/8)) == 1
 	}
 
 	void render(){
