@@ -13,7 +13,7 @@
 
 To use the button names, just pass it into any method asking for a String for a button ID:
 ```Java
-if ( button("UP")) { doSomething() } 
+if ( button("Up")) { doSomething() } 
 ```
 
 
