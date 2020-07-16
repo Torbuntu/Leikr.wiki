@@ -10,7 +10,7 @@ This is another tutorial translated from the excellent work done in the TIC-80 t
 
 Start a new game folder with the following structure inside the Programs directory of Leikr:
 ```
-SimplePlat/
+Snake/
 ../Audio/Sound/eat.wav
 ../Code/Snake.groovy
 ../program.properties
