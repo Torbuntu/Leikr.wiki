@@ -1,12 +1,12 @@
 # Graphics: Raw Drawing, Images, Sprites, Text and Maps
 
-## Version 0.0.16
+## Version 0.0.19
 
 The Leikr display resolution is limited to 240x160. While the system provides 34 indexed palette colors, there is no actual restriction on colors that Leikr can display either via loaded images or by supplying an RGB String value to a drawing method.
 
 #### For Colors API which is also part of the `Screen` object, see [[Colors]]
 
-The Leikr `lScreen` Object contains the API for graphics.
+The Leikr `lGraphics` Object contains the API for graphics.
 
 #### params in [] are optional
 
@@ -19,7 +19,7 @@ The Leikr `lScreen` Object contains the API for graphics.
 |`void fillCircle(color, x, y, r)`||
 |`void drawLineSegment(color, x1, y1, x2, y2)`||
 
-|Images||
+|Textures||
 |----|----|
 |`void loadImages()`||
 |`void drawTexture(name, x, y)`||
@@ -39,7 +39,7 @@ The Leikr `lScreen` Object contains the API for graphics.
 |`void spriteSc(id, x, y, scaleX, scaleY, flipX, flipY`||
 
 
-|Text||
+|Strings||
 |----|----|
 |`void drawString(color, text,  x,  y)`||
 |`void drawString(color, text,  x,  y,  width)`||
@@ -49,13 +49,12 @@ The Leikr `lScreen` Object contains the API for graphics.
 |----|----|
 |`void loadMap(map)`||
 |`void drawMap()`||
-|`void drawMap(x, y)`||
-|`void drawMap(x, y, int layer)`||
+|`void drawMap(x, y, [layer])`||
 |`void drawMap(x, y, sx, sy, w, h)`||
-|`void drawMap(x, y, sx, sy, w, h, int layer)`||
-|`int getMapTileId(x, y)`||
-|`void setMapTile(x, y, int id)`||
-|`void removeMapTile(x, y)`||
+|`void drawMap(x, y, sx, sy, w, h, [layer])`||
+|`int getMapTileId(x, y, [layer])`||
+|`void setMapTile(id, x, y, [layer])`||
+|`void removeMapTile(x, y, [layer])`||
 |`int getMapHeight()`||
 |`int getMapWidth()`||
 
