@@ -1,6 +1,6 @@
 # Leikr Helper API
 
-## Version 0.0.17
+## Version 1.0.7
 
 |API||
 |----|----|
