@@ -1,6 +1,6 @@
 # Leikr Overrides
 
-## Version 0.0.17
+## Version 1.0.7
 
 Leikr contains a number of methods that are meant to be Overridden in order to provide the custom functionality desired for the game or program.
 
