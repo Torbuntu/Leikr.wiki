@@ -1,6 +1,6 @@
 # Simple Platform Tutorial
 
-## Leikr Version 0.0.17
+## Leikr Version 1.0.7
 
 #### Prerequisites 
 
@@ -13,7 +13,7 @@ SimplePlat/
 ../program.properties
 ```
 ## Sprites.png
-This is the default sprite file used by Leikr. It must be named `Sprites.png`. For this demo, I just drew a green 8x8 box (I used [GIMP - GNU Image Manipulation Program](https://www.gimp.org/)
+This is the default sprite file used by Leikr. It must be named `Sprites.png`. For this demo, I just drew a green 8x8 box (I used [GIMP - GNU Image Manipulation Program](https://www.gimp.org/) )
 
 
 ## map.tmx
