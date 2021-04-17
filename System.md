@@ -2,7 +2,8 @@
 
 ## Version 0.0.15
 
-The Leikr System object `lSystem` contains an advanced system API as well as methods for maths operations.
+The Leikr System object contains an advanced system API as well as methods for maths operations.
+
 
 |Maths Utils | |
 |----|----|
@@ -10,14 +11,17 @@ The Leikr System object `lSystem` contains an advanced system API as well as met
 |`float cosDeg(degrees)`||
 |`float sin(radians)`||
 |`float sinDeg(degrees)`||
-|`float ceil(val)`||
-|`float floor(val)`||
+|`float ceil(value)`||
+|`float floor(value)`||
 |`int randInt(range)`||
 |`int randInt(start, end)`||
 |`float randFloat(range)`||
 |`float randFloat(start, end)`||
-|`int round(number)`||
+|`int round(value)`||
 
+## Experimental Utilities
+
+These items are subject to change or complete removal.
 |Experimental||
 |----|----|
 |`boolean collides(x1, y1, w1, h1, x2, y2, w2, h2`||
