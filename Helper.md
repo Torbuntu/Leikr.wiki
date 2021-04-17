@@ -4,6 +4,12 @@
 
 |API||
 |----|----|
-|`int getUsedSprites()`|Returns how many sprites have been used. Useful for determining how many sprite calls are left if you limit the number. The maximum calls to any sprite render method is 128.|
+|`int getUsedSprites()`|Returns how many sprite draw calls have been made. The maximum is 128.|
+|`void loadSpriteSheet(String name)`|Loads a spritesheet from another package in the Programs directory.|
+|`void loadProgram(String name)`|Loads another program from the Programs directory, closing the current running program.|
+|`void setFont(String path, int spacing, int width, int height)`|Sets a custom font for your program.|
+|`String getProgramPath()`|Returns the path to the Programs directory.|
+|`String getDataPath()`|Returns the path to the Data directory.|
 |`int FPS()`|Returns the current FPS as an integer.|
-|`void pause()`|pauses the game|
+|`void pause()`|Pauses the game|
+|`void pause(boolean shouldPause)`|Pauses running program based on a variable.|
