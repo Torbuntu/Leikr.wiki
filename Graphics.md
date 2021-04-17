@@ -1,12 +1,12 @@
 # Graphics: Raw Drawing, Images, Sprites, Text and Maps
 
-## Version 0.0.19
+## Version 1.0.7
 
 The Leikr display resolution is limited to 240x160. While the system provides 34 indexed palette colors, there is no actual restriction on colors that Leikr can display either via loaded images or by supplying an RGB String value to a drawing method.
 
-#### For Colors API which is also part of the `Screen` object, see [[Colors]]
+#### For Colors API which is also part of the `Graphics` object, see [[Colors]]
 
-The Leikr `lGraphics` Object contains the API for graphics.
+The Leikr `Graphics` Object contains the API for graphics, see [[Helper]]
 
 #### params in [] are optional
 
@@ -34,10 +34,11 @@ The Leikr `lGraphics` Object contains the API for graphics.
 |`void sprite(id, x, y, flipX, flipY, rotation, [size])`||
 |`void sprite(ids[], x, y, w, h, [size])`||
 |`void sprite(ids[], x, y, w, h, flipX, flipY, [size])`||
-|`void spriteSc(id, x, y, scale)`||
-|`void spriteSc(id, x, y, scaleX, scaleY`||
-|`void spriteSc(id, x, y, scaleX, scaleY, flipX, flipY`||
-
+|`void spriteSc(id, x, y, scale, [size])`||
+|`void spriteSc(id, x, y, scaleX, scaleY, [size])`||
+|`void spriteSc(id, x, y, scaleX, scaleY, degree, [size])`||
+|`void spriteSc(id, x, y, scaleX, scaleY, flipX, flipY, [size])`||
+|`void spriteSc(id, x, y, scaleX, scaleY, flipX, flipY, degree, [size])`||
 
 |Strings||
 |----|----|
@@ -50,9 +51,8 @@ The Leikr `lGraphics` Object contains the API for graphics.
 |`void loadMap(map)`||
 |`void drawMap()`||
 |`void drawMap(x, y, [layer])`||
-|`void drawMap(x, y, sx, sy, w, h)`||
 |`void drawMap(x, y, sx, sy, w, h, [layer])`||
-|`int getMapTileId(x, y, [layer])`||
+|`int getMapTile(x, y, [layer])`||
 |`void setMapTile(id, x, y, [layer])`||
 |`void removeMapTile(x, y, [layer])`||
 |`int getMapHeight()`||
