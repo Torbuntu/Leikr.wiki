@@ -18,15 +18,8 @@ The Leikr System object `lSystem` contains an advanced system API as well as met
 |`float randFloat(start, end)`||
 |`int round(number)`||
 
-|System||
-|----|----|
-|`void loadProgram(String name)`|Loads a program by the given name|
-|`void setFont(String path, int spacing, int width, int height)`| Sets the Leikr font to a custom font.|
-
-
 |Experimental||
 |----|----|
-|`void loadSpriteSheet(sheetName)`||
 |`boolean collides(x1, y1, w1, h1, x2, y2, w2, h2`||
 |`boolean collides(a[], b[])`||
 |`boolean point(x, y, x2, y2, w, h)`||
