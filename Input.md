@@ -1,12 +1,12 @@
 # Leikr supports Keyboard, Mouse and USB Gamepad Controllers
-## Version: 0.0.15
+## Version: 1.0.7
 
 |Input System Objects||
 |----|----|
-|`lKeyboard`| This object can be passed to non main classes to get the keyboard input methods.|
-|`lMouse`| This object can be passed to non main classes to get the mouse input methods.|
-|`lControllerA`, `lControllerB`|Controller objects for getting controller input in non main classes.|
-
+|`Keyboard`| This object can be passed to non main classes to get the keyboard input methods.|
+|`Mouse`| This object can be passed to non main classes to get the mouse input methods.|
+|`ControllerA`, `ControllerB`|Controller objects for getting controller input in non main classes.|
+###### See [[Helper]]
 
 ## input handling
 #### Note: All input to `key(String key)` method must be a String in the Start Case (initial letter capitalized) otherwise true will be returned regardless. 
