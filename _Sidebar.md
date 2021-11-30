@@ -3,19 +3,4 @@
 
 **[[API]]**
 
-* [[Helper]]
-* [[Overrides]]
-* [[System]]
-* [[Graphics]]
-* [[Colors]]
-* [[Audio]]
-* [[Input]]
-* [[Sandbox]]
-* **Properties**
-  * [[program.properties]]
-  * [[system.properties]]
-* **Tutorials**
-  * [[Simple Platformer]]
-  * [[Snake Clone]]
-  * [[Simple Collision Detection]]
-* [[Experimental]]
+*under construction for version 1.10.1*
